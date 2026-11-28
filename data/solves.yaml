@@ -3,6 +3,8 @@
 # status:   solved             - answers the question as stated; appears to be new after a documented search
 #           independent-proof  - answers the question; an earlier resolution is reported elsewhere
 #           corollary          - answers the question, but follows quickly from known work (credited in the repo)
+#           partial            - proved progress on a named conjecture that remains open as a whole
+#           computation        - exact value / enumeration / search with reproducible replays
 # type:     Proof | Disproof | Counterexample | Construction | Algorithm | Hardness | Exact value | Asymptotics | Classification
 # lean:     full | partial | none     (full = the headline theorem itself is formalized)
 

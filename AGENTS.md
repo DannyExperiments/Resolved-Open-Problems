@@ -18,8 +18,8 @@ python3 scripts/check_links.py       # every repo, PDF and DOI must resolve
 1. The result's repository is **public** at `https://github.com/DannyExperiments/<repo>`, and its PDF path exists on `main`.
 2. Its **DOI resolves** (`https://doi.org/api/handles/<doi>` returns a handle). No DOI yet → do not add it; wait for the release.
 3. The problem was **stated as open in a citable source** (paper, thesis, problem list, OEIS, Erdős Problems, catalog entry with a primary source). You can quote the location (section, question/conjecture number, page).
-4. The repository records **independent audits** (mathematical and literature/priority) that passed. A repo that is only a computation, enumeration or exploration goes under `Computations & Enumerations`, and is not counted as a solve.
-5. The repository's own README/STATUS does not describe the result as partial, conditional, or pending repair. Partial results are not listed.
+4. The repository records **independent audits** (mathematical and literature/priority) that passed. A repo that is only a computation, enumeration or search gets status `computation`.
+5. The repository's own README/STATUS does not describe the result as conditional, a "candidate", or pending repair. Proved partial progress on a named conjecture that stays open (e.g. Tuza's conjecture for a graph class) gets status `partial`; a partial answer to a stated question is not listed.
 
 If any item fails, do not add the entry; report which item failed.
 
@@ -33,7 +33,7 @@ Gather everything from the target repository itself (clone it with `git clone --
 | `repo` | the repository name, exactly |
 | `category` | one of the categories listed in `scripts/build_readme.py` (`CATEGORIES`). Pick the field of the *original problem*, not of the proof technique. Use the MSC 2020 top-level class of the source paper as the tiebreaker. Do not invent a new category without the owner's approval. |
 | `type` | `Proof`, `Disproof`, `Counterexample`, `Construction`, `Algorithm`, `Hardness`, `Exact value`, `Asymptotics`, or `Classification` |
-| `status` | `solved` / `independent-proof` / `corollary`, defined below. Copy the repository's own classification; never upgrade it. |
+| `status` | `solved` / `corollary` / `independent-proof` / `partial` / `computation`, defined below. Copy the repository's own classification; never upgrade it. Only `solved` entries appear in the field tables and the headline count; the others get their own sections. |
 | `result` | one sentence, at most ~200 characters, stating the answer precisely (quantifiers, model, scope). Paraphrase the repo's "Answer"/"Result" line; no hype words ("first", "breakthrough", "groundbreaking"). |
 | `source.cite` | authors, short title or venue, year, and the exact location (e.g. `Akmal, PhD thesis (MIT, 2024), Open Problem 3, p. 92`) |
 | `source.url` | a DOI or stable URL of the source, if the repository gives one |
@@ -52,6 +52,8 @@ Quote every string value in YAML (`"..."`): an unquoted ` #` starts a comment an
 - `solved`: answers the question exactly as stated in the source, and a documented search found no earlier resolution ("appears to be new after a documented search").
 - `independent-proof`: answers it, but an earlier resolution is reported elsewhere; the repo credits it.
 - `corollary`: answers it, but it follows quickly from known results; the repo credits them. Listed, not counted in the headline.
+- `partial`: proved progress on a named conjecture that remains open as a whole.
+- `computation`: an exact value, enumeration or search verified by reproducible replays.
 
 ## Committing
 

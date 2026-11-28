@@ -10,9 +10,21 @@ CATEGORIES = [  # display order
     "Geometry & Topology", "Real & Complex Analysis", "Functional Analysis & Operator Theory",
     "Dynamical Systems & Ergodic Theory", "Probability & Stochastic Processes", "Statistics",
     "Logic & Foundations", "Theory of Computation", "Game Theory & Social Choice",
-    "AI, Decision & Causal Reasoning", "Computations & Enumerations",
+    "AI, Decision & Causal Reasoning",
 ]
-STATUS = {"solved": "Solved", "independent-proof": "Independent proof", "corollary": "Corollary"}
+STATUS = {"solved": "Solved", "corollary": "Corollary", "independent-proof": "Independent proof",
+          "partial": "Partial result", "computation": "Computation"}
+# entries with these statuses get their own section at the end instead of a field table
+SECTIONS = [
+    ("corollary", "Corollaries of known work",
+     "These answer a question stated as open, but follow quickly from earlier results, which each repository credits. Not counted in the headline."),
+    ("independent-proof", "Independent proofs of previously solved problems",
+     "Each problem was answered here, but an earlier resolution is reported elsewhere; each repository credits it. Not counted in the headline."),
+    ("partial", "Partial results on major open problems",
+     "Proved progress on a named conjecture that remains open as a whole. Not counted in the headline."),
+    ("computation", "Computations and enumerations",
+     "Exact values, enumerations and computer searches with reproducible replays. Not counted in the headline."),
+]
 LEAN = {"full": "☑", "partial": "◐", "none": ""}
 CATALOG = "https://github.com/10m-u/open-problems-catalog"
 
@@ -37,7 +49,7 @@ def row(e):
     if e.get("doi"):
         links.append(f"[DOI](https://doi.org/{e['doi']})")
     return (f"| **[{esc(e['title'])}]({url})**<br>{esc(e['result'])} | {src} | {e['type']} | "
-            f"{STATUS[e['status']]} | {marks} | {' · '.join(links)} |")
+            f"{marks} | {' · '.join(links)} |")
 
 
 def build(data):
@@ -45,44 +57,55 @@ def build(data):
     for e in E:
         assert e["category"] in CATEGORIES, e["category"]
         assert e["status"] in STATUS, e["status"]
+    solved = sorted((e for e in E if e["status"] == "solved"), key=lambda e: e["title"].lower())
     by_cat = collections.OrderedDict((c, []) for c in CATEGORIES)
-    for e in sorted(E, key=lambda e: e["title"].lower()):
+    for e in solved:
         by_cat[e["category"]].append(e)
     st = collections.Counter(e["status"] for e in E)
-    solves = [e for e in E if e["category"] != "Computations & Enumerations"]
-    n_new = sum(1 for e in solves if e["status"] == "solved")
     n_lean = sum(1 for e in E if e.get("verification", {}).get("lean") in ("full", "partial"))
     n_doi = sum(1 for e in E if e.get("doi"))
 
     out = []
     w = out.append
     w("# Resolved Open Problems\n")
-    w(f"**{n_new} open problems from the research literature, resolved.** Each problem was stated as open in a published paper, "
+    w(f"**{st['solved']} open problems from the research literature, resolved.** Each problem was stated as open in a published paper, "
       "thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or "
       "counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.\n")
-    w("| Solved (apparently new) | Independent proofs | Corollaries | With Lean checks | With DOIs |")
-    w("|:-:|:-:|:-:|:-:|:-:|")
-    w(f"| **{st['solved']}** | {st['independent-proof']} | {st['corollary']} | {n_lean} | {n_doi} |\n")
+    w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | With Lean checks | With DOIs |")
+    w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
+    w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | {n_lean} | {n_doi} |\n")
     w("## Browse by field\n")
     w(" · ".join(f"[{c}](#{anchor(c)}) ({len(v)})" for c, v in by_cat.items() if v) + "\n")
+    extra = [(k, t, d) for k, t, d in SECTIONS if st[k]]
+    if extra:
+        w("Also listed, not counted in the headline: " + " · ".join(f"[{t}](#{anchor(t)}) ({st[k]})" for k, t, d in extra) + "\n")
     w("Symbols: ✅ independent mathematical and literature audits · 🔢 reproducible computation · "
       "☑ headline theorem checked in Lean · ◐ part of the argument checked in Lean. "
       "Status labels are defined [below](#status-labels).\n")
+    HEAD = ["| Result | Original source | Type | Checks | Links |", "|---|---|---|:-:|---|"]
     for c, v in by_cat.items():
         if not v:
             continue
         w(f"## {c}\n")
-        w("| Result | Original source | Type | Status | Checks | Links |")
-        w("|---|---|---|---|:-:|---|")
+        out.extend(HEAD)
         for e in v:
+            w(row(e))
+        w("")
+    for k, t, d in extra:
+        w(f"## {t}\n")
+        w(d + "\n")
+        out.extend(HEAD)
+        for e in sorted((e for e in E if e["status"] == k), key=lambda e: e["title"].lower()):
             w(row(e))
         w("")
     w("## Status labels\n")
     w("- **Solved**: the repository answers the question exactly as stated in the source, and a documented literature search "
       "found no earlier resolution. Novelty is stated as \"appears to be new after a documented search\", never as certain.")
     w("- **Independent proof**: the question is answered, but an earlier resolution is reported elsewhere; the repository credits it.")
-    w("- **Corollary**: the answer follows quickly from known results, which the repository credits. Corollaries are listed but not "
-      "counted in the headline number.\n")
+    w("- **Corollary**: the answer follows quickly from known results, which the repository credits.")
+    w("- **Partial result**: proved progress on a named conjecture that remains open as a whole.")
+    w("- **Computation**: an exact value, enumeration or search, verified by reproducible replays.")
+    w("Only **Solved** entries appear in the field tables and the headline number.\n")
     w("## How these results were produced\n")
     w("The problems were selected from the research literature, many through the "
       f"[open-problems catalog]({CATALOG}). Proofs were found with AI systems and then gated before release: independent "
