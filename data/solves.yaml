@@ -1,0 +1,126 @@
+# Source of truth for the index. Edit this file, then run: python3 scripts/build_readme.py
+#
+# status:   solved             - answers the question as stated; appears to be new after a documented search
+#           independent-proof  - answers the question; an earlier resolution is reported elsewhere
+#           corollary          - answers the question, but follows quickly from known work (credited in the repo)
+# type:     Proof | Disproof | Counterexample | Construction | Algorithm | Hardness | Exact value | Asymptotics | Classification
+# lean:     full | partial | none     (full = the headline theorem itself is formalized)
+
+entries:
+  - title: Every tredoku pattern admits a digit filling
+    repo: tredoku-pattern-digit-filling
+    category: Combinatorics & Graph Theory
+    type: Proof
+    status: solved
+    result: "Every tredoku pattern can be filled with the digits 1–9 so that every diamond and every line along a run of three diamonds contains each digit once."
+    source:
+      cite: "Blackburn, Tredoku patterns, Electron. J. Combin. 33(3) (2026) #P3.58, concluding remarks item 2"
+      url: https://doi.org/10.37236/13659
+    catalog: Q2562
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24544626
+    released: 2026-11-26
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: Ultra log-concavity of domination counts of powers of paths and cycles
+    repo: domination-powers-ultra-log-concave
+    category: Combinatorics & Graph Theory
+    type: Proof
+    status: independent-proof
+    result: "For all n and ℓ, the dominating-set counts of the ℓ-th powers of paths and cycles are ultra log-concave; Galvin and Zhang report an earlier resolution by Zheng and Qin."
+    source:
+      cite: "Galvin and Zhang, Discrete Math. 350(3) (2027) 115520, Conjecture 1.7"
+      url: https://doi.org/10.1016/j.disc.2026.115520
+    catalog: Q164
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24544624
+    released: 2026-11-26
+    verification: {audits: true, computation: true, lean: none}
+
+  - title: The shortest rosary on seven symbols
+    repo: seven-symbol-rosary
+    category: Combinatorics & Graph Theory
+    type: Exact value
+    status: solved
+    result: "The shortest rosary on seven symbols has 24 beads, so r(7) = 24 (OEIS A373728); the best published bound was r(7) ≤ 25."
+    source:
+      cite: "Gupta (1981), Guy's problem E22; OEIS A373728"
+      url: https://oeis.org/A373728
+    catalog: null
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24518488
+    released: 2026-11-25
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: Existential probability thresholds for 2-CNF formulas
+    repo: existential-threshold-2sat
+    category: Theory of Computation
+    type: Algorithm
+    status: solved
+    result: "2SAT-∃Prob≥p is decidable in O((1/p)^5.82 · |φ|) time, a fixed-parameter algorithm in 1/p, answering Akmal's Open Problem 3."
+    source:
+      cite: "Akmal, PhD thesis (MIT, 2024), Open Problem 3, p. 92"
+    catalog: Q74
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24567308
+    released: 2026-11-27
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: Temporal graph burning at edge-interval-membership width one
+    repo: temporal-graph-burning-width-one
+    category: Theory of Computation
+    type: Hardness
+    status: solved
+    result: "Temporal Graph Burning stays NP-complete with one edge activation per timestep and one activation per edge, so it is para-NP-complete in this width."
+    source:
+      cite: "Hand, PhD thesis (Glasgow, 2025), §6.1, p. 94"
+      url: https://doi.org/10.5525/gla.thesis.84865
+    catalog: Q72
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24568155
+    released: 2026-11-27
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: Attainment of the chain Young metric on rational step words
+    repo: chain-young-metric-attainment
+    category: Logic & Foundations
+    type: Proof
+    status: solved
+    result: "With rational letter distances, the chain Young distance between rational step words is attained by a finite chain, as Messick conjectured."
+    source:
+      cite: "Messick, PhD thesis (Cornell, 2016), §3.3, footnote 2"
+      url: https://ecommons.cornell.edu/entities/publication/ca4580ec-bb6a-4e1f-9390-2c1a63e9fe01
+    catalog: Q114
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24568149
+    released: 2026-11-27
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: A minimal system with a single orbit of generic points
+    repo: minimal-system-single-generic-orbit
+    category: Dynamical Systems & Ergodic Theory
+    type: Construction
+    status: solved
+    result: "A minimal system with an invariant measure whose generic points are exactly the integer translates of one point, so countably infinitely many."
+    source:
+      cite: "Deka, PhD dissertation (Jagiellonian University, 2024), Question 3.3.7, p. 23"
+    catalog: null
+    pdf: paper/main.pdf
+    doi: 10.5281/zenodo.24636060
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: Random first play in the Penney-ante game
+    repo: penney-ante-random-first-play
+    category: Probability & Stochastic Processes
+    type: Asymptotics
+    status: solved
+    result: "Against a uniformly random first word of length n, the second player's optimal win probability is 2/3 + (2/3)n·2⁻ⁿ + O(2⁻ⁿ), proving Conjecture 7.1 with c = 2/3."
+    source:
+      cite: "Phillips and Hildebrand, Integers 21 (2021) #A27, Conjecture 7.1 and (7.4)"
+      url: https://math.colgate.edu/~integers/v27/v27.pdf#page=23
+    catalog: Q2597
+    pdf: paper/manuscript.pdf
+    doi: 10.5281/zenodo.24624856
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: partial}

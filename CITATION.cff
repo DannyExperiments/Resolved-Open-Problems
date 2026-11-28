@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "To cite an individual result, use its own DOI. To cite this index as a whole, use the metadata below."
+title: "Resolved Open Problems"
+type: dataset
+authors:
+  - name: "DannyExperiments"
+repository-code: "https://github.com/DannyExperiments/Resolved-Open-Problems"
+keywords:
+  - open problems
+  - conjectures
+  - counterexamples
+  - mathematics
