@@ -637,7 +637,7 @@ entries:
     released: 2026-11-27
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "The Recurrence Threshold for Real-Power Rademacher Walks"
+  - title: "The recurrence threshold for real-power Rademacher walks"
     repo: rademacher-power-threshold
     category: "Probability & Stochastic Processes"
     type: "Classification"
@@ -937,7 +937,7 @@ entries:
     released: 2026-11-28
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "A counterexample to the Ottaviani--Shapiro isolated-zero conjecture"
+  - title: "A counterexample to the Ottaviani–Shapiro isolated-zero conjecture"
     repo: ottaviani-shapiro-sos-counterexample
     category: "Algebra & Algebraic Geometry"
     type: "Counterexample"
@@ -1042,7 +1042,7 @@ entries:
     released: 2026-11-28
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "Reachability in Unary Signed Continuous VASS"
+  - title: "Reachability in unary signed continuous VASS"
     repo: unary-signed-continuous-vass
     category: "Theory of Computation"
     type: "Classification"
@@ -1057,7 +1057,7 @@ entries:
     released: 2026-11-27
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "Optimal Replies in the Flipped Penney-Ante Game"
+  - title: "Optimal replies in the flipped Penney-Ante game"
     repo: flipped-penney-ante-optimal-replies
     category: "Probability & Stochastic Processes"
     type: "Classification"
@@ -1087,7 +1087,7 @@ entries:
     released: 2026-11-27
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "Planar Strictly Convex Hyperrigidity"
+  - title: "Planar strictly convex hyperrigidity"
     repo: planar-strict-convex-hyperrigidity
     category: "Functional Analysis & Operator Theory"
     type: "Proof"
@@ -1137,7 +1137,7 @@ entries:
     category: "Geometry & Topology"
     type: "Counterexample"
     status: solved
-    result: "An exact primitive N=8 elliptic-billiard orbit has both focal signed antipedal areas equal to zero, so the unqualified area quotient of row k_607 is 0/0 there; the quotient is 1 wherever the common area is nonzero."
+    result: "An exact primitive N=8 elliptic-billiard orbit has both focal signed antipedal areas equal to zero, so the area-ratio invariant listed as k_607 in the source table is undefined (0/0) there; the quotient is 1 wherever the common area is nonzero."
     source:
       cite: "Reznik, Garcia and Koiller, Eighty New Invariants of N-Periodics in the Elliptic Billiard, arXiv:2004.12497v11, table row k_607"
       url: "https://arxiv.org/abs/2004.12497v11"
@@ -1207,7 +1207,7 @@ entries:
     released: 2026-08-08
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "A Rank Method for Complements of Finite Coset Unions"
+  - title: "A rank method for complements of finite coset unions"
     repo: finite-coset-union-complement
     category: "Algebra & Algebraic Geometry"
     type: "Proof"
@@ -1402,7 +1402,7 @@ entries:
     released: 2026-08-02
     verification: {audits: true, computation: true, lean: none}
 
-  - title: "Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups"
+  - title: "Nonhyperfinite conjugacy of finitely generated discrete subgroups"
     repo: nonhyperfinite-conjugacy
     category: "Logic & Foundations"
     type: "Construction"
@@ -1462,7 +1462,7 @@ entries:
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
 
-  - title: "A Two-Round Counterexample to a Minimax Probability Comparison"
+  - title: "A two-round counterexample to a minimax probability comparison"
     repo: two-round-minimax-counterexample
     category: "Probability & Stochastic Processes"
     type: "Counterexample"

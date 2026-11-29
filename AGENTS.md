@@ -29,7 +29,7 @@ Gather everything from the target repository itself (clone it with `git clone --
 
 | Field | Where it comes from |
 |---|---|
-| `title` | `title:` in its `CITATION.cff` (sentence case, as written there) |
+| `title` | `title:` in its `CITATION.cff`, converted to sentence case (capitalize only the first word and proper names); use an en dash (–), never `--` |
 | `repo` | the repository name, exactly |
 | `category` | one of the categories listed in `scripts/build_readme.py` (`CATEGORIES`). Pick the field of the *original problem*, not of the proof technique. Use the MSC 2020 top-level class of the source paper as the tiebreaker. Do not invent a new category without the owner's approval. |
 | `type` | `Proof`, `Disproof`, `Counterexample`, `Construction`, `Algorithm`, `Hardness`, `Exact value`, `Asymptotics`, or `Classification` |
@@ -66,5 +66,7 @@ Quote every string value in YAML (`"..."`): an unquoted ` #` starts a comment an
 
 - Never add a private repository, a private evidence repository, chat links, local paths, or personal data.
 - Never change a status, title, or result to make an entry sound stronger than its repository says.
+- Never use internal project labels (lane names, packet or cycle numbers, table-row codes without explanation) in a `result` line; write it for a mathematician reading cold.
+- Never describe the AI-run audits as independent review or peer review.
 - Never remove an entry because it was disproved without also telling the owner; instead set it aside in a note in the PR description.
 - Never change visibility, branch protection, releases or DOIs of this or any other repository; those are owner decisions.

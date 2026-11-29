@@ -61,24 +61,27 @@ def build(data):
     for e in solved:
         by_cat[e["category"]].append(e)
     st = collections.Counter(e["status"] for e in E)
-    n_lean = sum(1 for e in E if e.get("verification", {}).get("lean") in ("full", "partial"))
+    n_full = sum(1 for e in E if e.get("verification", {}).get("lean") == "full")
+    n_part = sum(1 for e in E if e.get("verification", {}).get("lean") == "partial")
     n_doi = sum(1 for e in E if e.get("doi"))
 
     out = []
     w = out.append
     w("# Resolved Open Problems\n")
-    w(f"**{(st['solved'] // 5) * 5}+ open problems from the research literature, resolved.** Each problem was stated as open in a published paper, "
-      "thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or "
-      "counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.\n")
-    w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | With Lean checks | With DOIs |")
-    w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
-    w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | **{len(E)}** | {n_lean} | {n_doi} |\n")
+    w(f"**{(st['solved'] // 5) * 5}+ open problems from the research literature, resolved.** Each problem was stated as open in a paper, "
+      "preprint, thesis or problem list. The proofs were found and audited by AI systems and curated by DannyExperiments. "
+      "Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, "
+      "AI-run mathematical and literature audits, reproducible checks, an AI disclosure and a DOI. "
+      "None of these results has been peer reviewed.\n")
+    w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | Full Lean check | Partial Lean check | With DOIs |")
+    w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
+    w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | **{len(E)}** | {n_full} | {n_part} | {n_doi} |\n")
     w("## Browse by field\n")
     w(" · ".join(f"[{c}](#{anchor(c)}) ({len(v)})" for c, v in by_cat.items() if v) + "\n")
     extra = [(k, t, d) for k, t, d in SECTIONS if st[k]]
     if extra:
         w("Also listed, not counted in the headline: " + " · ".join(f"[{t}](#{anchor(t)}) ({st[k]})" for k, t, d in extra) + "\n")
-    w("Symbols: ✅ independent mathematical and literature audits · 🔢 reproducible computation · "
+    w("Symbols: ✅ AI-run mathematical and literature audits · 🔢 reproducible computation · "
       "☑ headline theorem checked in Lean · ◐ part of the argument checked in Lean. "
       "Status labels are defined [below](#status-labels).\n")
     HEAD = ["| Result | Original source | Type | Checks | Links |", "|---|---|---|:-:|---|"]
@@ -106,10 +109,10 @@ def build(data):
     w("- **Computation**: an exact value, enumeration or search, verified by reproducible replays.")
     w("Only **Solved** entries appear in the field tables and the headline number.\n")
     w("## How these results were produced\n")
-    w("The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: independent "
-      "mathematical audits, literature and priority searches against the latest version of each source, reproducible "
+    w("The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: "
+      "mathematical audits by separate AI model instances that did not see the original reasoning, AI-run literature and priority searches against the latest version of each source, reproducible "
       "computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. "
-      "These audits are not peer review. Corrections are welcome as issues on the individual repositories.\n")
+      "These audits are not peer review, and no result here should be treated as refereed. Corrections are welcome as issues on the individual repositories.\n")
     w("## How to cite\n")
     w("Cite the individual result by its DOI, listed in each row and in each repository's `CITATION.cff`. "
       "To cite this index as a whole, use [`CITATION.cff`](CITATION.cff).\n")
