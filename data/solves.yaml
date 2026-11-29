@@ -1731,3 +1731,33 @@ entries:
     doi: "10.5281/zenodo.24641551"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A limiting law for common descendants in the uniform random directed acyclic graph"
+    repo: common-descendants-random-dag
+    category: "Probability & Stochastic Processes"
+    type: "Asymptotics"
+    status: solved
+    result: "For each fixed d ≥ 2, the number of common descendants of consecutive vertices n and n+1 in the uniform random d-DAG, scaled by n^((d−1)/d), converges in distribution to an explicit law built from two independent gamma variables."
+    source:
+      cite: "Burghart, Ancestries and descendants in a random DAG, AofA 2026, LIPIcs 381, Article 7, p. 7:2, problem (i)"
+      url: "https://drops.dagstuhl.de/storage/00lipics/lipics-vol381-aofa2026/LIPIcs.AofA.2026.7/LIPIcs.AofA.2026.7.pdf"
+    catalog: Q3395
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24642303"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Six rounds for ninety social golfers in ten groups of nine"
+    repo: social-golfer-90-six-rounds
+    category: "Combinatorics & Graph Theory"
+    type: "Construction"
+    status: partial
+    result: "An explicit, Lean-checked schedule of six rounds for 90 golfers in ten groups of nine with no repeated pair, raising the published lower bound from five to six; the exact maximum (at most eleven) remains open."
+    source:
+      cite: "Miller, Valkov and Abel, Symmetry 18 (2026) 269, Table 5, p. 26 (ownSG(90,9): five rounds, upper bound eleven)"
+      url: "https://doi.org/10.3390/sym18020269"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24642243"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: full}
