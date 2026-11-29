@@ -1476,3 +1476,18 @@ entries:
     doi: "10.5281/zenodo.24624848"
     released: 2026-11-28
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A strict gap for a common PAC-Bayes comparator"
+    repo: pac-bayes-comparator-attainability
+    category: "Statistics"
+    type: "Counterexample"
+    status: solved
+    result: "No: for two iid fair Bernoulli labels, every prechosen proper closed convex comparator falls strictly short of the expected optimistic PAC-Bayes-kl bound (gap ≥ (7−√34)/80). The follow-up 'how close' question stays open."
+    source:
+      cite: "Foong, Bruinsma, Burt and Turner, How tight can PAC-Bayes be in the small data regime?, NeurIPS 2021, Open Problem 1, p. 10"
+      url: "https://proceedings.neurips.cc/paper_files/paper/2021/file/214cfbe603b7f9f9bc005d5f53f7a1d3-Paper.pdf"
+    catalog: Q949
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24572901"
+    released: 2026-11-27
+    verification: {audits: true, computation: true, lean: partial}
