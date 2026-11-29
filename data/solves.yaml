@@ -1416,3 +1416,48 @@ entries:
     doi: "10.5281/zenodo.24624846"
     released: 2026-11-28
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Finite-q Levin–Lubinsky asymptotics for sharp Nikolskii constants"
+    repo: finite-q-nikolskii-constants
+    category: "Real & Complex Analysis"
+    type: "Asymptotics"
+    status: solved
+    result: "For every 0 < p < q < ∞, the sharp L^p-to-L^q Nikolskii constant for trigonometric polynomials of degree n, divided by n^(1/p−1/q), tends to the sharp constant for entire functions of exponential type one."
+    source:
+      cite: "Gorbachev, arXiv:2609.32072v1, §7(1); Levin and Lubinsky, Comput. Methods Funct. Theory 15 (2015), (1.5)"
+      url: "https://doi.org/10.1007/s40315-015-0113-3"
+    catalog: Q3145
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24638403"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The quadrilateral spectrum of a non-normal lattice Lindbladian"
+    repo: quadrilateral-lindblad-spectrum
+    category: "Functional Analysis & Operator Theory"
+    type: "Proof"
+    status: solved
+    result: "For each G > 0, the nearest-neighbour zero-phase lattice Lindbladian has Hilbert–Schmidt spectrum equal to the filled quadrilateral with vertices −8G, −4i, 0, 4i, proving Klausen's Conjecture 5.5."
+    source:
+      cite: "Klausen, arXiv:2206.09879v3, Conjecture 5.5, p. 11"
+      url: "https://arxiv.org/abs/2206.09879"
+    catalog: Q3190
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24638409"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Cantor sets of subsums with continuum many representations"
+    repo: cantor-sets-of-continuum-subsums
+    category: "Real & Complex Analysis"
+    type: "Proof"
+    status: solved
+    result: "For an absolutely summable real sequence with infinitely many nonzero terms, every subsum with continuum many representations lies in a Cantor set of such subsums inside any prescribed neighbourhood."
+    source:
+      cite: "Głąb and Marchwicki, Cardinal functions of purely atomic measures, Results Math. 75 (2020) Art. 141, Problem 2.7, p. 9"
+      url: "https://doi.org/10.1007/s00025-020-01260-x"
+    catalog: Q3243
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24638411"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
