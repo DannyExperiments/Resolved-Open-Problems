@@ -20,4 +20,6 @@ jobs:
       - name: README matches data/solves.yaml
         run: python scripts/build_readme.py --check
       - name: Repository, PDF and DOI links resolve
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/check_links.py
