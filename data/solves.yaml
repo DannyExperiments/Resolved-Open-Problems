@@ -1401,3 +1401,18 @@ entries:
     doi: "10.5281/zenodo.21762477"
     released: 2026-08-02
     verification: {audits: true, computation: true, lean: none}
+
+  - title: "Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups"
+    repo: nonhyperfinite-conjugacy
+    category: "Logic & Foundations"
+    type: "Construction"
+    status: solved
+    result: "In a connected six-dimensional Lie group, conjugacy on discrete subgroups isomorphic to Z^3 is not essentially hyperfinite: the SL2(Z) action on the two-torus reduces continuously to it."
+    source:
+      cite: "Bergfalk and Smythe, arXiv:2512.24996v1 (2025), §9, Question 17"
+      url: "https://arxiv.org/abs/2512.24996"
+    catalog: Q2023
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24624846"
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: partial}

@@ -1,14 +1,14 @@
 # Resolved Open Problems
 
-**83 open problems from the research literature, resolved.** Each problem was stated as open in a published paper, thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.
+**84 open problems from the research literature, resolved.** Each problem was stated as open in a published paper, thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.
 
 | Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | With Lean checks | With DOIs |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **83** | 3 | 4 | 1 | 2 | 86 | 93 |
+| **84** | 3 | 4 | 1 | 2 | 87 | 94 |
 
 ## Browse by field
 
-[Combinatorics & Graph Theory](#combinatorics--graph-theory) (7) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (4) · [Geometry & Topology](#geometry--topology) (7) · [Real & Complex Analysis](#real--complex-analysis) (7) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (6) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (3) · [Probability & Stochastic Processes](#probability--stochastic-processes) (8) · [Statistics](#statistics) (8) · [Logic & Foundations](#logic--foundations) (1) · [Theory of Computation](#theory-of-computation) (14) · [Game Theory & Social Choice](#game-theory--social-choice) (7) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
+[Combinatorics & Graph Theory](#combinatorics--graph-theory) (7) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (4) · [Geometry & Topology](#geometry--topology) (7) · [Real & Complex Analysis](#real--complex-analysis) (7) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (6) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (3) · [Probability & Stochastic Processes](#probability--stochastic-processes) (8) · [Statistics](#statistics) (8) · [Logic & Foundations](#logic--foundations) (2) · [Theory of Computation](#theory-of-computation) (14) · [Game Theory & Social Choice](#game-theory--social-choice) (7) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
 
 Also listed, not counted in the headline: [Corollaries of known work](#corollaries-of-known-work) (3) · [Independent proofs of previously solved problems](#independent-proofs-of-previously-solved-problems) (4) · [Partial results on major open problems](#partial-results-on-major-open-problems) (1) · [Computations and enumerations](#computations-and-enumerations) (2)
 
@@ -109,6 +109,7 @@ Symbols: ✅ independent mathematical and literature audits · 🔢 reproducible
 | Result | Original source | Type | Checks | Links |
 |---|---|---|:-:|---|
 | **[Attainment of the chain Young metric on rational step words](https://github.com/DannyExperiments/chain-young-metric-attainment)**<br>With rational letter distances, the chain Young distance between rational step words is attained by a finite chain, as Messick conjectured. | [Messick, PhD thesis (Cornell, 2016), §3.3, footnote 2](https://ecommons.cornell.edu/entities/publication/ca4580ec-bb6a-4e1f-9390-2c1a63e9fe01) | Proof | ✅🔢◐ | [repo](https://github.com/DannyExperiments/chain-young-metric-attainment) · [PDF](https://github.com/DannyExperiments/chain-young-metric-attainment/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24568149) |
+| **[Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups](https://github.com/DannyExperiments/nonhyperfinite-conjugacy)**<br>In a connected six-dimensional Lie group, conjugacy on discrete subgroups isomorphic to Z^3 is not essentially hyperfinite: the SL2(Z) action on the two-torus reduces continuously to it. | [Bergfalk and Smythe, arXiv:2512.24996v1 (2025), §9, Question 17](https://arxiv.org/abs/2512.24996) | Construction | ✅🔢◐ | [repo](https://github.com/DannyExperiments/nonhyperfinite-conjugacy) · [PDF](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24624846) |
 
 ## Theory of Computation
 
