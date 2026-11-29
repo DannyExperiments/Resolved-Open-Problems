@@ -1641,3 +1641,33 @@ entries:
     doi: "10.5281/zenodo.21762444"
     released: 2026-08-02
     verification: {audits: true, computation: false, lean: full}
+
+  - title: "Seventy-two runners are necessary and sufficient in two finite shifted-runner families"
+    repo: finite-menu-shifted-runners
+    category: "Number Theory"
+    type: "Exact value"
+    status: computation
+    result: "In the preregistered r72 shifted-runner menu (primes 2, 3, 5) and its 7-smooth enlargement, the minimum number of runners strictly covering the circle at radius 1/72 is 72; the unrestricted 71-runner question stays open."
+    source:
+      cite: "Munim Technologies, shifted-lonely-runner v0.29.0, PREREG_rules_r.md and RESULTS_rules_r.md (r72 tier, reported UNKNOWN)"
+      url: "https://github.com/munimtechnologies/shifted-lonely-runner/releases/tag/v0.29.0"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24640984"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Convergence in law for the noisy binary-tree min–max game"
+    repo: binary-minmax-tree-convergence
+    category: "Probability & Stochastic Processes"
+    type: "Proof"
+    status: solved
+    result: "On a binary tree with independent fair edge signs and zero terminal payoffs, the optimal min–max value after 2n moves converges in distribution on the even integers; the limiting parameter is not determined."
+    source:
+      cite: "Angel, Ray and Spinka, A noisy min-max game on trees, arXiv:2605.11539v1 (2026), §6 Problem 6.1, p. 25"
+      url: "https://arxiv.org/abs/2605.11539"
+    catalog: Q3295
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24640982"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
