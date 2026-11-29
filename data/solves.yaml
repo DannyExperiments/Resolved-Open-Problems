@@ -1956,3 +1956,31 @@ entries:
     doi: "10.5281/zenodo.24649928"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+  - title: "Failure of cone closure for left tensor-nilpotence"
+    repo: left-tensor-nilpotence-cone
+    category: "Algebra & Algebraic Geometry"
+    type: "Counterexample"
+    status: solved
+    result: "A fixed morphism has a tensor power vanishing on both end terms Q[t]/(t) of a distinguished triangle, while every tensor power acts nontrivially on the middle term Q[t]/(t²), so left tensor-nilpotence for a fixed morphism is not closed under cones, answering Miller's Remark 10.2."
+    source:
+      cite: "Miller, On functoriality and the tensor product property in noncommutative tensor-triangular geometry, arXiv:2505.01899v3, Remark 10.2, p. 25"
+      url: "https://arxiv.org/abs/2505.01899v3"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24653039"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+  - title: "Two orthonormal bases with complete weavings and a nonminimal weaving"
+    repo: complete-nonminimal-weaving
+    category: "Functional Analysis & Operator Theory"
+    type: "Counterexample"
+    status: corollary
+    result: "Woven completeness does not imply woven minimality for frame constituents: for two orthonormal bases of weighted exponentials every weaving is complete, yet a half-line weaving stays complete after a deletion; this follows from Lai and Tang's critical half-shift with a short Fourier argument covering all weavings."
+    source:
+      cite: "Pai, Rocha and Yu, Woven weighted exponentials, arXiv:2608.14393v1 (2026), question before Corollary 3.14, p. 10"
+      url: "https://arxiv.org/abs/2608.14393v1"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24653063"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
