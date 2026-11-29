@@ -1701,3 +1701,33 @@ entries:
     doi: "10.5281/zenodo.24641283"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Exact normal-play CRIM nimbers for partitions with at most four rows"
+    repo: crim-four-row-nimbers
+    category: "Game Theory & Social Choice"
+    type: "Classification"
+    status: solved
+    result: "Exact normal-play Sprague–Grundy values of Column-Row Impartial Merge for every partition with at most four rows (or columns), of unrestricted size, via a parity reduction of column counts and a 1,296-entry table."
+    source:
+      cite: "Bašić, Gottlieb and Krnc, arXiv:2606.16828v1 (2026), §5, Question 2, p. 18"
+      url: "https://arxiv.org/abs/2606.16828"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24641853"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Sharp letter-distribution stability for ABBB word searches over arbitrary alphabets"
+    repo: abbb-word-search-stability
+    category: "Combinatorics & Graph Theory"
+    type: "Proof"
+    status: solved
+    result: "For ABBB word searches on rectangular tori over any alphabet, letter frequencies lie within total variation (14/5)·δ of (1/5 A, 4/5 B), where δ is the relative concentration deficit; 14/5 is sharp."
+    source:
+      cite: "Ferudun, Zenodo preprint (10 Oct 2026), sharp all-alphabet ABBB stability question; Halberstam and Schildkraut, Questions 9.3 and 9.6"
+      url: "https://doi.org/10.5281/zenodo.23282536"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24641551"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
