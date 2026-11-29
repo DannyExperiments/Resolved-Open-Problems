@@ -247,7 +247,7 @@ The problems were selected from the research literature. Proofs were found with 
 
 ## Corrections
 
-To report an error in a proof, an earlier resolution, or a misreading of the source, open an issue on that result's repository. To report a problem with the listing itself (a wrong category, a broken link, a missing entry), open an issue on this index. When a report is confirmed, the repository is corrected and the entry here is reclassified, for example to Corollary or Independent proof, with the reason stated in the repository. Entries are not silently removed.
+To report an error in a proof, an earlier resolution, or a misreading of the source, open an issue on that result's repository. To report a problem with the listing itself (a wrong category, a broken link, a missing entry), open an issue on this index or email mathrepoerror@gmail.com. When a report is confirmed, the repository is corrected and the entry here is reclassified, for example to Corollary or Independent proof, with the reason stated in the repository. Entries are not silently removed.
 
 ## How to cite
 

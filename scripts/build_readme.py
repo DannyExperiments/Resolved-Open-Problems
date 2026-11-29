@@ -5,8 +5,8 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OWNER = "DannyExperiments"
-# Public contact for corrections; leave None until a dedicated alias exists.
-CONTACT_EMAIL = None
+# Public contact for corrections (dedicated alias set by the owner).
+CONTACT_EMAIL = "mathrepoerror@gmail.com"
 
 CATEGORIES = [  # display order
     "Combinatorics & Graph Theory", "Number Theory", "Algebra & Algebraic Geometry",
