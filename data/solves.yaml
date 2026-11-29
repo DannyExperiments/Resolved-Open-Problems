@@ -1626,3 +1626,18 @@ entries:
     doi: "10.5281/zenodo.21875135"
     released: 2026-08-10
     verification: {audits: true, computation: false, lean: partial}
+
+  - title: "An Explicit Fixed-Divisor Bound for A211420"
+    repo: a211420-fixed-divisor
+    category: "Number Theory"
+    type: "Proof"
+    status: corollary
+    result: "For all n ≥ 0, r ≥ 1 and k ∈ {1,2,3}, ∏(kn+i) over i ≤ r divides L_r^r·a_n with L_r = lcm(1,…,8r−1): an explicit constant for Bala's C(k,r) conjecture, whose existence also follows from Landau's criterion."
+    source:
+      cite: "OEIS A211420, comment by Peter Bala (26 Aug 2025): the C(k,r) conjecture"
+      url: "https://oeis.org/A211420"
+    catalog: null
+    pdf: "paper/a211420_formalized.pdf"
+    doi: "10.5281/zenodo.21762444"
+    released: 2026-08-02
+    verification: {audits: true, computation: false, lean: full}
