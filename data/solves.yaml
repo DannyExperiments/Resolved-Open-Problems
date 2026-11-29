@@ -1491,3 +1491,138 @@ entries:
     doi: "10.5281/zenodo.24572901"
     released: 2026-11-27
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Two orthogonal non-Latin Italian squares in every order from five onward"
+    repo: orthogonal-italian-squares-all-orders
+    category: "Combinatorics & Graph Theory"
+    type: "Construction"
+    status: solved
+    result: "For every n ≥ 5 there are two orthogonal Italian squares of order n, each with a negative entry, answering both variants of Problem 8.1."
+    source:
+      cite: "Ernst, Lia, O'Brien, Sheekey and Zumbrägel, Generalising Latin square orthogonality and Frobenius–König with alternating sign matrices, arXiv:2606.25884v1 (2026), §8, Problem 8.1"
+      url: "https://arxiv.org/abs/2606.25884"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24640238"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Polynomial-time verification of width-two ReLU networks on an interval"
+    repo: width-two-relu-verification
+    category: "Theory of Computation"
+    type: "Algorithm"
+    status: solved
+    result: "For explicit width-two ReLU layers with binary rational weights, deciding whether an output condition holds for some input in [0,1] is in deterministic polynomial time."
+    source:
+      cite: "Bournez, Cohen, Cohen and Wurm, Fractal Gadgets for Neural Networks: The Complexity of the Narrow Regime, arXiv:2610.06092v1 (2026), §6, p. 30 (model: Definition 2.1, p. 4)"
+      url: "https://arxiv.org/abs/2610.06092"
+    catalog: Q3281
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24640240"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A four-point counterexample for the farthest-of-two stationary-law map"
+    repo: four-point-markov-counterexample
+    category: "Probability & Stochastic Processes"
+    type: "Counterexample"
+    status: solved
+    result: "On a constructed four-point metric, an open set of starting laws converges to full-support limits under the farthest-of-two stationary-law map, disproving Conjecture 5 for that rule."
+    source:
+      cite: "Aldous, Cruz and Feng, arXiv:2403.18153v1, Conjecture 5, pp. 14–15"
+      url: "https://arxiv.org/abs/2403.18153"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24639738"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Orthogonal mates of the diamond Italian square"
+    repo: diamond-italian-square-mates
+    category: "Combinatorics & Graph Theory"
+    type: "Classification"
+    status: solved
+    result: "The order-n diamond Italian square has a Latin orthogonal mate exactly when n is coprime to 6, and a mate with a negative entry exactly when additionally n ≥ 7."
+    source:
+      cite: "Ernst, Lia, O'Brien, Sheekey and Zumbrägel, Generalising Latin square orthogonality and Frobenius–König with alternating sign matrices, arXiv:2606.25884v1 (2026), §8, unnumbered diamond question, p. 26"
+      url: "https://arxiv.org/abs/2606.25884"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24639736"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The MacNeille completion of the Latin-square Bruhat order at order four"
+    repo: latin-square-macneille-completion
+    category: "Combinatorics & Graph Theory"
+    type: "Exact value"
+    status: partial
+    result: "The MacNeille completion of the order-four Latin-square Bruhat order has 45,348 elements, and the completion of every order is distributive exactly for orders one to three; the general description of larger completions remains open."
+    source:
+      cite: "Carnevale and O'Brien, A Bruhat order for Latin squares and alternating sign hypermatrices, arXiv:2605.25727v1 (2026), §7 second question"
+      url: "https://arxiv.org/abs/2605.25727"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24638413"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "An 840 × 6 shorthand universal torus for seven-symbol permutations"
+    repo: permutation-torus-840-by-6
+    category: "Combinatorics & Graph Theory"
+    type: "Construction"
+    status: partial
+    result: "An 840 × 6 seven-symbol grid shows every ordered six-symbol selection in a cyclic 2 × 3 window exactly once, settling one dimension tuple; the general dimension classification remains open."
+    source:
+      cite: "Gerlach, Hartung, Herkenrath, Sawada and Williams, Research problems on Gray codes and universal cycles, arXiv:2609.27583v1 (2026), §1 dimension-classification question"
+      url: "https://arxiv.org/abs/2609.27583"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24627902"
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: none}
+
+  - title: "Premature certification under fixed-radius FAST sampling"
+    repo: fixed-radius-fast-certificate
+    category: "AI, Decision & Causal Reasoning"
+    type: "Counterexample"
+    status: partial
+    result: "For every fixed spherical radius and optimism parameter, FAST with its published stopping boundary can certify a suboptimal action with probability at least 1/4 (noiseless, one constraint); Gaussian and dimension-scaled variants remain open."
+    source:
+      cite: "Gangrade, Pacchiano, Scott and Saligrama, Feasible Action Search for Bandit Linear Programs via Thompson Sampling, ICML 2025 (PMLR 267), §3.4, p. 9"
+      url: "https://proceedings.mlr.press/v267/gangrade25a.html"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24572903"
+    released: 2026-11-27
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Three exact onset minima for the LLRL ant"
+    repo: llrl-ant-highway-onset
+    category: "Theory of Computation"
+    type: "Exact value"
+    status: partial
+    result: "With 9, 10 and 11 painted cells the earliest entry of the LLRL ant into the period-384 highway is at update 79, 35 and 8, each by a unique seed; the budgets 7 and 8 remain open."
+    source:
+      cite: "V3R1T4S, LLRL ant minimal seed, known-unknowns/graphs-games-automata benchmark specification (GitHub, 2026)"
+      url: "https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/graphs-games-automata/llrl-ant-minimal-seed.md"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24627892"
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: none}
+
+  - title: "A spectral characterization of the random series-parallel distance exponent"
+    repo: random-series-parallel-distance-exponent
+    category: "Probability & Stochastic Processes"
+    type: "Asymptotics"
+    status: partial
+    result: "For every p in (1/2,1) the expected-distance growth exponent of random series-parallel graphs is the attained maximal eigenvalue of an explicit sum/min operator; no closed formula for the exponent is given."
+    source:
+      cite: "Benjamini, Euclidean vs. Graph Metric, in Erdős Centennial, Bolyai Soc. Math. Stud. 25 (2013), 35–57, Question 9.6"
+      url: "https://doi.org/10.1007/978-3-642-39286-3_2"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.21875135"
+    released: 2026-08-10
+    verification: {audits: true, computation: false, lean: partial}
