@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "To cite an individual result, use its own DOI. To cite this index as a whole, use the metadata below."
+message: "To cite an individual result, use the version DOI in that result’s CITATION.cff. To cite the full index, use the metadata below."
 title: "Resolved Open Problems"
 type: dataset
 authors:
