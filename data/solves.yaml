@@ -1671,3 +1671,18 @@ entries:
     doi: "10.5281/zenodo.24640982"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Tuza's inequality for maximum average degree at most 7.5 (= 15/2)"
+    repo: tuza-max-average-degree-7.5
+    category: "Combinatorics & Graph Theory"
+    type: "Proof"
+    status: partial
+    result: "Tuza's inequality τ ≤ 2ν holds for every graph with maximum average degree < 7.5, improving Puleo's mad < 7 (2015); the case mad = 7.5 assumes Kandasamy's unrefereed Δ ≤ 10 theorem. Tuza's conjecture remains open."
+    source:
+      cite: "Tuza's conjecture (1981); Puleo, European J. Combin. 49 (2015) 134–152, Theorem 1.2 (mad < 7)"
+      url: "https://doi.org/10.1016/j.ejc.2015.03.006"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24429313"
+    released: 2026-11-21
+    verification: {audits: true, computation: true, lean: none}
