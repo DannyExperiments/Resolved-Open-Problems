@@ -1461,3 +1461,18 @@ entries:
     doi: "10.5281/zenodo.24638411"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A Two-Round Counterexample to a Minimax Probability Comparison"
+    repo: two-round-minimax-counterexample
+    category: "Probability & Stochastic Processes"
+    type: "Counterexample"
+    status: solved
+    result: "The conjectured chain P^(Ab) ≤ P^(ab) ≤ P^(aB) for count-based minimax games fails already at two rounds (e.g. p = 1/1000); at two rounds the failure holds exactly below a unique crossing p* ≈ 0.02785."
+    source:
+      cite: "Cardona-Tobon, Sturm and Swart, arXiv:2409.02660v1 (2024), after Proposition 1, p. 2, and §1.4"
+      url: "https://arxiv.org/abs/2409.02660"
+    catalog: Q2287
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24624848"
+    released: 2026-11-28
+    verification: {audits: true, computation: true, lean: partial}
