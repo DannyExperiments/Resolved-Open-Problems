@@ -1686,3 +1686,18 @@ entries:
     doi: "10.5281/zenodo.24429313"
     released: 2026-11-21
     verification: {audits: true, computation: true, lean: none}
+
+  - title: "Proper sample compression for closed neighborhoods in degenerate graphs"
+    repo: proper-neighborhood-compression
+    category: "Theory of Computation"
+    type: "Construction"
+    status: solved
+    result: "Closed neighbourhoods in graphs of degeneracy at most t admit a polynomial-time proper sample compression scheme of size t+1 samples plus O((t+1)log(t+2)) bits, so the size is bounded by a function of degeneracy alone."
+    source:
+      cite: "Bourneuf, Hodor, Micek and Rambaud, arXiv:2604.02949v1 (2026), §9, Question 5, p. 25"
+      url: "https://arxiv.org/abs/2604.02949"
+    catalog: Q3370
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24641283"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
