@@ -19,7 +19,7 @@ python3 scripts/check_links.py       # every repo, PDF and DOI must resolve
 2. Its **DOI resolves** (`https://doi.org/api/handles/<doi>` returns a handle). No DOI yet → do not add it; wait for the release.
 3. The problem was **stated as open in a citable source** (paper, thesis, problem list, OEIS, Erdős Problems, catalog entry with a primary source). You can quote the location (section, question/conjecture number, page).
 4. The repository records **independent audits** (mathematical and literature/priority) that passed. A repo that is only a computation, enumeration or search gets status `computation`.
-5. The repository's own README/STATUS does not describe the result as conditional, a "candidate", or pending repair. Proved partial progress on a named conjecture that stays open (e.g. Tuza's conjecture for a graph class) gets status `partial`; a partial answer to a stated question is not listed.
+5. The repository's own README/STATUS does not describe the result as conditional, a "candidate", or pending repair. Proved partial progress on a stated question or named conjecture that stays open as a whole gets status `partial`, and its `result` must say what is settled and what remains open.
 
 If any item fails, do not add the entry; report which item failed.
 
@@ -52,7 +52,7 @@ Quote every string value in YAML (`"..."`): an unquoted ` #` starts a comment an
 - `solved`: answers the question exactly as stated in the source, and a documented search found no earlier resolution ("appears to be new after a documented search").
 - `independent-proof`: answers it, but an earlier resolution is reported elsewhere; the repo credits it.
 - `corollary`: answers it, but it follows quickly from known results; the repo credits them. Listed, not counted in the headline.
-- `partial`: proved progress on a named conjecture that remains open as a whole.
+- `partial`: proved progress on a stated question or named conjecture that remains open as a whole.
 - `computation`: an exact value, enumeration or search verified by reproducible replays.
 
 ## Committing

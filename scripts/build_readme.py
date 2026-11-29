@@ -20,8 +20,8 @@ SECTIONS = [
      "These answer a question stated as open, but follow quickly from earlier results, which each repository credits. Not counted in the headline."),
     ("independent-proof", "Independent proofs of previously solved problems",
      "Each problem was answered here, but an earlier resolution is reported elsewhere; each repository credits it. Not counted in the headline."),
-    ("partial", "Partial results on major open problems",
-     "Proved progress on a named conjecture that remains open as a whole. Not counted in the headline."),
+    ("partial", "Partial results",
+     "Proved progress on a stated open problem or named conjecture that remains open as a whole; each entry says what is settled and what is not. Not counted in the headline."),
     ("computation", "Computations and enumerations",
      "Exact values, enumerations and computer searches with reproducible replays. Not counted in the headline."),
 ]
@@ -68,12 +68,12 @@ def build(data):
     out = []
     w = out.append
     w("# Resolved Open Problems\n")
-    w(f"**{st['solved']} open problems from the research literature, resolved.** Each problem was stated as open in a published paper, "
+    w(f"**{(st['solved'] // 5) * 5}+ open problems from the research literature, resolved.** Each problem was stated as open in a published paper, "
       "thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or "
       "counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.\n")
-    w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | With Lean checks | With DOIs |")
-    w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
-    w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | {n_lean} | {n_doi} |\n")
+    w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | With Lean checks | With DOIs |")
+    w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
+    w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | **{len(E)}** | {n_lean} | {n_doi} |\n")
     w("## Browse by field\n")
     w(" · ".join(f"[{c}](#{anchor(c)}) ({len(v)})" for c, v in by_cat.items() if v) + "\n")
     extra = [(k, t, d) for k, t, d in SECTIONS if st[k]]
@@ -103,7 +103,7 @@ def build(data):
       "found no earlier resolution. Novelty is stated as \"appears to be new after a documented search\", never as certain.")
     w("- **Independent proof**: the question is answered, but an earlier resolution is reported elsewhere; the repository credits it.")
     w("- **Corollary**: the answer follows quickly from known results, which the repository credits.")
-    w("- **Partial result**: proved progress on a named conjecture that remains open as a whole.")
+    w("- **Partial result**: proved progress on a stated problem or named conjecture that remains open as a whole.")
     w("- **Computation**: an exact value, enumeration or search, verified by reproducible replays.")
     w("Only **Solved** entries appear in the field tables and the headline number.\n")
     w("## How these results were produced\n")

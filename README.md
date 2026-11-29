@@ -1,16 +1,16 @@
 # Resolved Open Problems
 
-**89 open problems from the research literature, resolved.** Each problem was stated as open in a published paper, thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.
+**85+ open problems from the research literature, resolved.** Each problem was stated as open in a published paper, thesis or problem list. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, independent audits, reproducible checks and a DOI. The results have not been peer reviewed.
 
-| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | With Lean checks | With DOIs |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **89** | 3 | 4 | 1 | 2 | 92 | 99 |
+| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | With Lean checks | With DOIs |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **89** | 3 | 4 | 1 | 2 | **99** | 92 | 99 |
 
 ## Browse by field
 
 [Combinatorics & Graph Theory](#combinatorics--graph-theory) (7) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (4) · [Geometry & Topology](#geometry--topology) (7) · [Real & Complex Analysis](#real--complex-analysis) (9) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (7) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (3) · [Probability & Stochastic Processes](#probability--stochastic-processes) (9) · [Statistics](#statistics) (9) · [Logic & Foundations](#logic--foundations) (2) · [Theory of Computation](#theory-of-computation) (14) · [Game Theory & Social Choice](#game-theory--social-choice) (7) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
 
-Also listed, not counted in the headline: [Corollaries of known work](#corollaries-of-known-work) (3) · [Independent proofs of previously solved problems](#independent-proofs-of-previously-solved-problems) (4) · [Partial results on major open problems](#partial-results-on-major-open-problems) (1) · [Computations and enumerations](#computations-and-enumerations) (2)
+Also listed, not counted in the headline: [Corollaries of known work](#corollaries-of-known-work) (3) · [Independent proofs of previously solved problems](#independent-proofs-of-previously-solved-problems) (4) · [Partial results](#partial-results) (1) · [Computations and enumerations](#computations-and-enumerations) (2)
 
 Symbols: ✅ independent mathematical and literature audits · 🔢 reproducible computation · ☑ headline theorem checked in Lean · ◐ part of the argument checked in Lean. Status labels are defined [below](#status-labels).
 
@@ -184,9 +184,9 @@ Each problem was answered here, but an earlier resolution is reported elsewhere;
 | **[Quantitative Erdos-Gallai Deficits for Edge-Imbalance Multisets](https://github.com/DannyExperiments/imbalance-conjecture)**<br>If adjacent vertices of a finite simple graph have unequal degrees, the multiset of edge imbalances is the degree multiset of a finite simple graph; Raoui proved this earlier. | [Kozerenko and Serdiuk, New results on imbalance graphic graphs, Opuscula Math. 43(1) (2023) 81-100, Conjecture 5.5](https://doi.org/10.7494/OpMath.2023.43.1.81) | Proof | ✅🔢 | [repo](https://github.com/DannyExperiments/imbalance-conjecture) · [PDF](https://github.com/DannyExperiments/imbalance-conjecture/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.21762477) |
 | **[Ultra log-concavity of domination counts of powers of paths and cycles](https://github.com/DannyExperiments/domination-powers-ultra-log-concave)**<br>For all n and ℓ, the dominating-set counts of the ℓ-th powers of paths and cycles are ultra log-concave; Galvin and Zhang report an earlier resolution by Zheng and Qin. | [Galvin and Zhang, Discrete Math. 350(3) (2027) 115520, Conjecture 1.7](https://doi.org/10.1016/j.disc.2026.115520) | Proof | ✅🔢 | [repo](https://github.com/DannyExperiments/domination-powers-ultra-log-concave) · [PDF](https://github.com/DannyExperiments/domination-powers-ultra-log-concave/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24544624) |
 
-## Partial results on major open problems
+## Partial results
 
-Proved progress on a named conjecture that remains open as a whole. Not counted in the headline.
+Proved progress on a stated open problem or named conjecture that remains open as a whole; each entry says what is settled and what is not. Not counted in the headline.
 
 | Result | Original source | Type | Checks | Links |
 |---|---|---|:-:|---|
@@ -206,7 +206,7 @@ Exact values, enumerations and computer searches with reproducible replays. Not 
 - **Solved**: the repository answers the question exactly as stated in the source, and a documented literature search found no earlier resolution. Novelty is stated as "appears to be new after a documented search", never as certain.
 - **Independent proof**: the question is answered, but an earlier resolution is reported elsewhere; the repository credits it.
 - **Corollary**: the answer follows quickly from known results, which the repository credits.
-- **Partial result**: proved progress on a named conjecture that remains open as a whole.
+- **Partial result**: proved progress on a stated problem or named conjecture that remains open as a whole.
 - **Computation**: an exact value, enumeration or search, verified by reproducible replays.
 Only **Solved** entries appear in the field tables and the headline number.
 
