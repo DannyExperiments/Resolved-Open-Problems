@@ -230,7 +230,7 @@ Only **Solved** entries appear in the field tables and the headline number.
 
 ## How these results were produced
 
-The problems were selected from the research literature, many through the [open-problems catalog](https://github.com/10m-u/open-problems-catalog). Proofs were found with AI systems and then gated before release: independent mathematical audits, literature and priority searches against the latest version of each source, reproducible computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. These audits are not peer review. Corrections are welcome as issues on the individual repositories.
+The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: independent mathematical audits, literature and priority searches against the latest version of each source, reproducible computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. These audits are not peer review. Corrections are welcome as issues on the individual repositories.
 
 ## How to cite
 

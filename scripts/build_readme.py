@@ -26,7 +26,6 @@ SECTIONS = [
      "Exact values, enumerations and computer searches with reproducible replays. Not counted in the headline."),
 ]
 LEAN = {"full": "☑", "partial": "◐", "none": ""}
-CATALOG = "https://github.com/10m-u/open-problems-catalog"
 
 
 def anchor(text):
@@ -107,8 +106,7 @@ def build(data):
     w("- **Computation**: an exact value, enumeration or search, verified by reproducible replays.")
     w("Only **Solved** entries appear in the field tables and the headline number.\n")
     w("## How these results were produced\n")
-    w("The problems were selected from the research literature, many through the "
-      f"[open-problems catalog]({CATALOG}). Proofs were found with AI systems and then gated before release: independent "
+    w("The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: independent "
       "mathematical audits, literature and priority searches against the latest version of each source, reproducible "
       "computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. "
       "These audits are not peer review. Corrections are welcome as issues on the individual repositories.\n")
