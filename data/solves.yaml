@@ -1761,3 +1761,198 @@ entries:
     doi: "10.5281/zenodo.24642243"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: full}
+
+  - title: "A simultaneous adapted Ray–Knight coupling"
+    repo: simultaneous-ray-knight-coupling
+    category: "Probability & Stochastic Processes"
+    type: "Construction"
+    status: solved
+    result: "One càdlàg family of pinned Gaussian free fields is coupled to the inverse-root-local-time field of the finite wired walk, with the prescribed marginals, adaptedness and a pathwise invariant."
+    source:
+      cite: "Biskup, Extremal properties of the random walk local time, arXiv:2502.09853v1 (2025), Question 2.15, p. 19"
+      url: "https://arxiv.org/abs/2502.09853v1"
+    catalog: Q3592
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649958"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Metric-independent expansiveness under finite coproducts"
+    repo: metric-independent-expansiveness-coproducts
+    category: "Dynamical Systems & Ergodic Theory"
+    type: "Proof"
+    status: solved
+    result: "Finite coproducts of metrizable metric-independently expansive actions of one group are metric-independently expansive, with no local-compactness assumption on the summands."
+    source:
+      cite: "Rosa Ferrari, PhD thesis (Universidad de la República, 2025), Question 7.0.4, p. 96"
+      url: "https://www.cmat.edu.uy/biblioteca/monografias-y-tesis/tesis-doctorado/tesis-final.pdf/@@download/file/Tesis%20Final.pdf"
+    catalog: Q3635
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649953"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Acyclic labelled triangles can force extra Zassenhaus relations"
+    repo: acyclic-zassenhaus-relations
+    category: "Algebra & Algebraic Geometry"
+    type: "Counterexample"
+    status: solved
+    result: "Two transitive labelled triangles, at primes 2 and 3, violate the proposed restricted Lie presentation in grades 8 and 9, so acyclicity of the orientation does not imply it."
+    source:
+      cite: "Leoni, Martínez-Pérez and Weigel, Generalising a Theorem of Lichtman, arXiv:2606.27528v1 (2026), Question 9.3, §9"
+      url: "https://arxiv.org/abs/2606.27528v1"
+    catalog: Q3614
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649960"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A pre-regular mixed lattice that is not quasi-regular"
+    repo: pre-regular-mixed-lattice
+    category: "Functional Analysis & Operator Theory"
+    type: "Construction"
+    status: solved
+    result: "R^3 with the lexicographic initial order and the specific cone {b+c ≥ a, nonnegative} is a pre-regular real mixed lattice space that is not quasi-regular, answering Jokela's Question 1."
+    source:
+      cite: "Jokela, Mixed lattice structures, PhD thesis (Tampere University, 2024), Conclusions, Question 1"
+      url: "https://trepo.tuni.fi/handle/10024/155949"
+    catalog: Q3550
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649944"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Guarded Kleene algebra with tests has NL-complete language inclusion"
+    repo: gkat-inclusion-complexity
+    category: "Theory of Computation"
+    type: "Hardness"
+    status: solved
+    result: "Language inclusion for GKAT syntax trees is NL-complete over any fixed nonempty primitive test and action alphabets, so the known NL upper bound is optimal."
+    source:
+      cite: "Rooduijn, Kozen and Silva, A cyclic proof system for guarded Kleene algebra with tests, IJCAR 2024, LNCS (2024) 257–275, Proposition 2 and §7"
+      url: "https://doi.org/10.1007/978-3-031-63501-4_14"
+    catalog: Q3560
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649947"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Degree-one generation for harmonic algebras of integral box slices"
+    repo: harmonic-algebras-box-slices
+    category: "Algebra & Algebraic Geometry"
+    type: "Proof"
+    status: solved
+    result: "The harmonic algebra of every integral box slice over the rationals is generated in grade one, extending the equal-cap question of Libman and Miller beyond their cap-one theorem."
+    source:
+      cite: "Libman and Miller, Graded Ehrhart Theory for Hypersimplices, arXiv:2608.27438v1 (2026), §6"
+      url: "https://arxiv.org/abs/2608.27438v1"
+    catalog: Q3575
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649938"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A compact positive approximation without a lattice order"
+    repo: compact-positive-approximation
+    category: "Functional Analysis & Operator Theory"
+    type: "Counterexample"
+    status: solved
+    result: "One positive compact map gives positive factorizations converging strongly to the identity though the target cone spans a non-lattice, answering both forward-limit questions; reverse limit only partly settled."
+    source:
+      cite: "Arora, Glück and Schwenninger, The lattice structure of negative Sobolev and extrapolation spaces, Israel J. Math. (2026), Open Problems 5.1(a)–(b)"
+      url: "https://doi.org/10.1007/s11856-026-2934-3"
+    catalog: Q3643
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649942"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Nine agents are necessary and sufficient for instability under best-companion preferences"
+    repo: nine-agent-best-companion
+    category: "Game Theory & Social Choice"
+    type: "Exact value"
+    status: solved
+    result: "The smallest population admitting a preference profile with no stable partition into triples under best-companion preferences has nine agents; all 280 partitions of the nine-agent instance are blocked."
+    source:
+      cite: "McKay, PhD thesis (Glasgow, 2023), §4.5, p. 53"
+      url: "https://theses.gla.ac.uk/83367/3/2023McKayPhD.pdf"
+    catalog: Q3472
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649934"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The sharp growth of distinct-difference sets in a free group"
+    repo: distinct-differences-free-groups
+    category: "Combinatorics & Graph Theory"
+    type: "Asymptotics"
+    status: solved
+    result: "At each fixed rank n ≥ 2, the maximum size of a distinct-difference configuration of word-metric diameter at most d is Θ_n((2n−1)^(d/3)), matching Theorem 2.2 from below."
+    source:
+      cite: "Blackburn, Smith and Stewart, Subsets of free groups with distinct differences, Combinatorial Theory 5(4) (2025), Article 1, Open Problem 4.2"
+      url: "https://doi.org/10.5070/C65465667"
+    catalog: Q3471
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649936"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Equational validity for the time-warp algebra is coNP-complete"
+    repo: time-warp-equational-validity
+    category: "Theory of Computation"
+    type: "Classification"
+    status: solved
+    result: "Validity of equations in the time-warp algebra with meet, join, composition, identity and involution, on syntax-tree input, is coNP-complete; the source gave an exponential upper bound."
+    source:
+      cite: "van Gool, Guatto, Metcalfe and Santschi, Deciding Equations in the Time Warp Algebra, LMCS 20(1) (2024), §5, p. 8:18"
+      url: "https://lmcs.episciences.org/12948"
+    catalog: Q3564
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649930"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Justified-envy-free partitions for symmetric ternary preferences"
+    repo: symmetric-ternary-justified-envy
+    category: "Game Theory & Social Choice"
+    type: "Algorithm"
+    status: solved
+    result: "Every symmetric ternary additively separable hedonic game on a multiple of three agents has a justified-envy-free partition into triples, computable in polynomial time."
+    source:
+      cite: "McKay, Cseh and Manlove, Envy-freeness in 3D hedonic games, Auton. Agent. Multi-Agent Syst. 38 (2024) 37, §5"
+      url: "https://doi.org/10.1007/s10458-024-09657-6"
+    catalog: Q3475
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649932"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Deterministic mean-payoff automata do not always admit deterministic safety–liveness decompositions"
+    repo: deterministic-mean-payoff-decomposition
+    category: "Theory of Computation"
+    type: "Counterexample"
+    status: solved
+    result: "A three-state binary deterministic automaton has no lower or upper mean-payoff decomposition into a safe majorant and a live language of a finite deterministic automaton, refuting both claims posed."
+    source:
+      cite: "Boker, Henzinger, Mazzocchi and Saraç, Safety and Liveness of Quantitative Properties and Automata, LMCS 21(2) (2025), question after Theorem 9.5, p. 2:49"
+      url: "https://doi.org/10.46298/LMCS-21(2:2)2025"
+    catalog: Q3433
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649897"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "An infinite-support extreme point in a combinatorial Banach space"
+    repo: infinite-support-extreme-point
+    category: "Functional Analysis & Operator Theory"
+    type: "Construction"
+    status: solved
+    result: "A noncompact hereditary family of finite sets has a real combinatorial Banach space with an extreme point positive in every coordinate, answering the finite-support question after Problem 4.0.1."
+    source:
+      cite: "Jachimek, Combinatorial Banach Spaces, PhD thesis (University of Wrocław, 2025), question after Problem 4.0.1, Chapter 4, p. 65"
+      url: "https://bip.uni.wroc.pl/download/attachment/50013/rozprawa-doktorska-s_jachimek.pdf"
+    catalog: Q3450
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24649928"
+    released: 2026-11-29
+    verification: {audits: true, computation: true, lean: partial}
