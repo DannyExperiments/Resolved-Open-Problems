@@ -70,3 +70,7 @@ Quote every string value in YAML (`"..."`): an unquoted ` #` starts a comment an
 - Never describe the AI-run audits as independent review or peer review.
 - Never remove an entry because it was disproved without also telling the owner; instead set it aside in a note in the PR description.
 - Never change visibility, branch protection, releases or DOIs of this or any other repository; those are owner decisions.
+
+## Corrections
+
+The README promises that confirmed errors lead to reclassification, not silent removal. When a correction is confirmed, change the entry's `status` (and `result` if needed) to match the corrected repository, and say why in the commit message. The public corrections email is the `CONTACT_EMAIL` constant in `scripts/build_readme.py`; set it only when the owner gives you the address.

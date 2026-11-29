@@ -1,6 +1,6 @@
 # Resolved Open Problems
 
-**110+ open problems from the research literature, resolved.** Each problem was stated as open in a paper, preprint, thesis or problem list. The proofs were found and audited by AI systems and curated by DannyExperiments. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, AI-run mathematical and literature audits, reproducible checks, an AI disclosure and a DOI. None of these results has been peer reviewed.
+**110+ open problems from the research literature, resolved.** Each problem was stated as open in a paper, preprint, thesis or problem list. The proofs were found and audited by AI systems and curated by DannyExperiments. Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, AI-run mathematical and literature audits, reproducible checks, an AI disclosure and a DOI. None of these results has been peer reviewed. Found an error? See [Corrections](#corrections).
 
 | Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | Full Lean check | Partial Lean check | With DOIs |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -243,7 +243,11 @@ Only **Solved** entries appear in the field tables and the headline number.
 
 ## How these results were produced
 
-The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: mathematical audits by separate AI model instances that did not see the original reasoning, AI-run literature and priority searches against the latest version of each source, reproducible computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. These audits are not peer review, and no result here should be treated as refereed. Corrections are welcome as issues on the individual repositories.
+The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: mathematical audits by separate AI model instances that did not see the original reasoning, AI-run literature and priority searches against the latest version of each source, reproducible computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. These audits are not peer review, and no result here should be treated as refereed.
+
+## Corrections
+
+To report an error in a proof, an earlier resolution, or a misreading of the source, open an issue on that result's repository. To report a problem with the listing itself (a wrong category, a broken link, a missing entry), open an issue on this index. When a report is confirmed, the repository is corrected and the entry here is reclassified, for example to Corollary or Independent proof, with the reason stated in the repository. Entries are not silently removed.
 
 ## How to cite
 

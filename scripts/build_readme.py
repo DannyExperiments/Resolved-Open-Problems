@@ -5,6 +5,9 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OWNER = "DannyExperiments"
+# Public contact for corrections; leave None until a dedicated alias exists.
+CONTACT_EMAIL = None
+
 CATEGORIES = [  # display order
     "Combinatorics & Graph Theory", "Number Theory", "Algebra & Algebraic Geometry",
     "Geometry & Topology", "Real & Complex Analysis", "Functional Analysis & Operator Theory",
@@ -72,7 +75,8 @@ def build(data):
       "preprint, thesis or problem list. The proofs were found and audited by AI systems and curated by DannyExperiments. "
       "Each linked repository gives the original source, the answer, a complete proof, disproof or counterexample, "
       "AI-run mathematical and literature audits, reproducible checks, an AI disclosure and a DOI. "
-      "None of these results has been peer reviewed.\n")
+      "None of these results has been peer reviewed. "
+      "Found an error? See [Corrections](#corrections).\n")
     w("| Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | Full Lean check | Partial Lean check | With DOIs |")
     w("|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|")
     w(f"| **{st['solved']}** | {st['corollary']} | {st['independent-proof']} | {st['partial']} | {st['computation']} | **{len(E)}** | {n_full} | {n_part} | {n_doi} |\n")
@@ -112,7 +116,13 @@ def build(data):
     w("The problems were selected from the research literature. Proofs were found with AI systems and then gated before release: "
       "mathematical audits by separate AI model instances that did not see the original reasoning, AI-run literature and priority searches against the latest version of each source, reproducible "
       "computations, and Lean formalization where feasible. Each repository's `AI_DISCLOSURE.md` describes the exact roles. "
-      "These audits are not peer review, and no result here should be treated as refereed. Corrections are welcome as issues on the individual repositories.\n")
+      "These audits are not peer review, and no result here should be treated as refereed.\n")
+    w("## Corrections\n")
+    w("To report an error in a proof, an earlier resolution, or a misreading of the source, open an issue on that result's "
+      "repository. To report a problem with the listing itself (a wrong category, a broken link, a missing entry), open an issue "
+      "on this index" + (f" or email {CONTACT_EMAIL}" if CONTACT_EMAIL else "") + ". When a report is confirmed, the repository "
+      "is corrected and the entry here is reclassified, for example to Corollary or Independent proof, with the reason stated "
+      "in the repository. Entries are not silently removed.\n")
     w("## How to cite\n")
     w("Cite the individual result by its DOI, listed in each row and in each repository's `CITATION.cff`. "
       "To cite this index as a whole, use [`CITATION.cff`](CITATION.cff).\n")
