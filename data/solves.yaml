@@ -1984,3 +1984,181 @@ entries:
     doi: "10.5281/zenodo.24653063"
     released: 2026-11-29
     verification: {audits: true, computation: true, lean: partial}
+  - title: "Exact fixed-parameter counting for cograph vertex deletion"
+    repo: cograph-deletion-instance-counting
+    category: "Theory of Computation"
+    type: "Algorithm"
+    status: solved
+    result: "Labeled graphs on [n] that become cographs after at most k vertex deletions can be counted exactly by a deterministic f(k)·poly(n) bit-time algorithm, answering the cograph clause of the question."
+    source:
+      cite: "Hébert-Johnson, PhD dissertation (UC Santa Barbara, 2025), §5.3, p. 223"
+      url: "https://escholarship.org/uc/item/9646w20k"
+    catalog: Q4003
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666171"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Compact models for semialgebraic modal logic"
+    repo: compact-models-semialgebraic-modal-logic
+    category: "Logic & Foundations"
+    type: "Proof"
+    status: solved
+    result: "Every closed semialgebraic set has the modal logic of a compact polyhedron, and every sufficiently large radial truncation is a strong deformation retract with the same logic."
+    source:
+      cite: "Kreuzer, Modal Logics of Tame Topologies, MSc thesis (University of Amsterdam, 2026), question after Corollary 5.65, p. 81"
+      url: "https://scripties.uba.uva.nl/search?id=record_57368"
+    catalog: Q3757
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666115"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Exact symmetric implementation of equivariant qubit unitaries"
+    repo: exact-equivariant-unitary-circuits
+    category: "Theory of Computation"
+    type: "Construction"
+    status: solved
+    result: "Every unitary commuting with a finite group of qubit permutations has an exact, ancilla-clean circuit whose layers are symmetric under the group, in the commuting-layer threshold-gate model."
+    source:
+      cite: "Castro-Silva, Gur and Strelchuk, Symmetric quantum computation, ITCS 2026, §5"
+      url: "https://doi.org/10.4230/LIPIcs.ITCS.2026.35"
+    catalog: Q3862
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666143"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A Fibonacci-polynomial formula for fat-hook billiards"
+    repo: fat-hook-billiard-orbit-formula
+    category: "Combinatorics & Graph Theory"
+    type: "Exact value"
+    status: solved
+    result: "The number of diagonal billiard orbits in a fat-hook Young diagram (a^m, b^n) is given by an explicit formula in binary Fibonacci polynomials: two gcds in one regime, a small matrix rank in the other."
+    source:
+      cite: "Hemmer, Billiard orbits in Young diagrams: medial links, bicycle spaces, and domino tilings, arXiv:2609.16533v1 (2026), Problem 7.3"
+      url: "https://arxiv.org/abs/2609.16533"
+    catalog: Q3828
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666139"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Unbounded bordism complexity for a fixed incoming torus"
+    repo: fixed-target-torus-bordism-complexity
+    category: "Geometry & Topology"
+    type: "Counterexample"
+    status: solved
+    result: "For every n ≥ 2 the torus T^n admits null-bordant maps over a prescribed group whose PL bordisms to a trivial end need arbitrarily many simplices, so no uniform linear bound holds."
+    source:
+      cite: "Cha and Lim, Quantitative bordism over acyclic groups and Cheeger–Gromov rho-invariants, Geom. Topol. 30 (2026) 1899, Question 1.2, p. 1900"
+      url: "https://doi.org/10.2140/gt.2026.30.1899"
+    catalog: Q3961
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666161"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Irreducible Gaussian limits on sparse uniform hypergraphs"
+    repo: irreducible-gaussian-sums-at-all-interior-dimensions
+    category: "Probability & Stochastic Processes"
+    type: "Construction"
+    status: solved
+    result: "For every d ≥ 3 and 1 < α < d there are deterministic supports with all weights equal to one, combinatorial dimension α, and an irreducible Gaussian central limit theorem."
+    source:
+      cite: "Caravenna, Cottini and Peccati, On irreducible central limit theorems, arXiv:2510.00748 (2025), Question 2, p. 14"
+      url: "https://arxiv.org/abs/2510.00748"
+    catalog: Q3798
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666135"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Mackey-null subseries in complete topological vector spaces and in C_k(X)"
+    repo: mackey-null-subseries
+    category: "Functional Analysis & Operator Theory"
+    type: "Counterexample"
+    status: solved
+    result: "A separable complete topological vector space can lack property (MK), and real C_k(X) has (MK) exactly when zero-set sequences with compact-finite enlargements have locally finite subsequences."
+    source:
+      cite: "Gabriyelyan, Osipov and Reznichenko, Baire-type properties of topological vector spaces, Results Math. 81 (2026), Article 170, Problems 2.3 and 6.6"
+      url: "https://doi.org/10.1007/s00025-026-02731-3"
+    catalog: Q3944
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666154"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A compactly supported Fourier–Weyl coefficient outside the Fourier algebra"
+    repo: rephased-fourier-weyl-coefficient
+    category: "Functional Analysis & Operator Theory"
+    type: "Counterexample"
+    status: solved
+    result: "For a continuous even multiplier on the circle times the integers, a compactly supported rank-one trace-class coefficient has a non-integrable symplectic Fourier transform."
+    source:
+      cite: "Fulsche and Galke, Quantum harmonic analysis on locally compact abelian groups (2025), Question 3, p. 55"
+      url: "https://doi.org/10.1007/s00041-024-10140-9"
+    catalog: Q3746
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666131"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A shorter normality test for squarefree monomial ideals"
+    repo: squarefree-short-normality-test
+    category: "Algebra & Algebraic Geometry"
+    type: "Proof"
+    status: solved
+    result: "A squarefree monomial ideal with q ≥ 4 minimal generators is normal if and only if its powers 2 through q−2 are integrally closed."
+    source:
+      cite: "Chau, Duval, Faridi, Holleben, Morey and Şega, Symbolic powers and integral closures via extremal ideals, arXiv:2602.05076 (2026), Question 3.17, p. 16"
+      url: "https://arxiv.org/abs/2602.05076"
+    catalog: Q3895
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666147"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Symmetric lattice walks with identical returns and different shapes"
+    repo: symmetric-lattice-walks-different-shapes
+    category: "Probability & Stochastic Processes"
+    type: "Counterexample"
+    status: solved
+    result: "For every r ≥ 2 there are 2^(r−1) uniform symmetric aperiodic walks on Z^3 with identical origin-return probabilities at all times and pairwise affinely inequivalent step polytopes."
+    source:
+      cite: "Belmans, Galkin and Mukhopadhyay, Can one hear the shape of a lattice random walk?, arXiv:2610.08348 (2026), Question 6.10, p. 18"
+      url: "https://arxiv.org/abs/2610.08348"
+    catalog: Q4070
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666177"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Exact uniform sampling of vertex-deletion yes-instances"
+    repo: uniform-vertex-deletion-sampling
+    category: "Theory of Computation"
+    type: "Algorithm"
+    status: solved
+    result: "Labeled yes-instances of Cluster Vertex Deletion, Split Vertex Deletion and Feedback Vertex Set in Tournaments with budget k can be sampled exactly uniformly in expected 2^O(k)·poly(n) bit time."
+    source:
+      cite: "Hébert-Johnson, PhD dissertation (UC Santa Barbara, 2025), §5.3, p. 223"
+      url: "https://escholarship.org/uc/item/9646w20k"
+    catalog: Q4005
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666168"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
+  - title: "Maximal discrete extrapolation lattices"
+    repo: maximal-discrete-extrapolation-lattices
+    category: "Number Theory"
+    type: "Proof"
+    status: partial
+    result: "Answers the existence part of the question: maximal parameters exist, and the full-rank lattices that occur are exactly the imaginary quadratic integer rings of discriminants −3, −4 and −7; a characterization of all maximal parameters remains open."
+    source:
+      cite: "Fenner, Green and Homer, Fixed-parameter extrapolation and aperiodic order, Discrete Comput. Geom. 76 (2026), Open Question 11.11"
+      url: "https://doi.org/10.1007/s00454-025-00816-4"
+    catalog: null
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24666165"
+    released: 2026-11-30
+    verification: {audits: true, computation: true, lean: partial}
