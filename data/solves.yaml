@@ -2162,3 +2162,332 @@ entries:
     doi: "10.5281/zenodo.24666165"
     released: 2026-11-30
     verification: {audits: true, computation: true, lean: partial}
+  - title: "Two infinitary axiomatization questions in Abelian logic"
+    repo: archimedean-rules-abelian-logic
+    category: "Logic & Foundations"
+    type: "Proof"
+    status: solved
+    result: "The plain Archimedean rule alone axiomatizes infinitary real Abelian logic, while integer consequence strictly exceeds Abelian logic with the disjunctive Archimedean and (IDC) rules, refuting Conjecture 3.8."
+    source:
+      cite: "Cintula, Jankovec and Noguera, Superabelian logics, Rev. Symb. Log. (2026), §3: question after Theorem 3.4 (printed p. 229) and Conjecture 3.8 (printed p. 231)"
+      url: "https://doi.org/10.1017/S1755020326101129"
+    catalog: Q4651
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722099"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A path-poset classification of triangle-free braid graphs"
+    repo: braid-graphs-path-ideal-classification
+    category: "Combinatorics & Graph Theory"
+    type: "Classification"
+    status: solved
+    result: "A finite graph is the braid graph of a reduced expression in a simply laced, triangle-free Coxeter system exactly when it is the cover graph of the lattice of order ideals of a finite poset whose Hasse diagram is a path forest."
+    source:
+      cite: "Barnes, Breland, Ernst and Perry, Braid graphs in simply-laced triangle-free Coxeter systems are median, arXiv:2408.16839v1 (2024), §9(8), p. 22"
+      url: "https://arxiv.org/abs/2408.16839"
+    catalog: Q4647
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722096"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Critical groups of necklaces of complete graphs"
+    repo: clique-necklace-critical-groups
+    category: "Combinatorics & Graph Theory"
+    type: "Proof"
+    status: solved
+    result: "Attaching a copy of K_n to each edge of the cycle C_r gives critical group (Z/n)^{r(n−2)−2} ⊕ Z/(2rn) for all r, n ≥ 3, proving Tamimi's Conjecture 4.4.2; the case n = 3 already follows from earlier work of Chen and Mohar."
+    source:
+      cite: "Tamimi, The Sandpile & Smith Groups of Certain Classes of Graphs, PhD thesis (University of Essex, 2022), Conjecture 4.4.2, p. 115"
+      url: "https://repository.essex.ac.uk/33230/"
+    catalog: Q4710
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719282"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "An unstable product of commuting stable projections"
+    repo: commuting-stable-projections
+    category: "Functional Analysis & Operator Theory"
+    type: "Counterexample"
+    status: solved
+    result: "On an infinite-dimensional tensor product there are two commuting stable projections whose product is not stable and whose meet is not stable, answering the product and commuting-meet questions negatively."
+    source:
+      cite: "Dueñez and Iovino, Classification of bipartite observables I, arXiv:2610.11002v6 (2026), §12, Questions Q3 and Q4, p. 49"
+      url: "https://arxiv.org/abs/2610.11002"
+    catalog: Q4071
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719951"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The connected-set growth gap in regular graphs"
+    repo: connected-set-gap
+    category: "Combinatorics & Graph Theory"
+    type: "Asymptotics"
+    status: solved
+    result: "For d-regular graphs the exponential growth base c_d of the number of connected sets satisfies 2 − c_d = Θ(2^{−d}/d), so c_d = 2 − Θ(2^{−d}) is false; the same order holds for connected dominating sets."
+    source:
+      cite: "Cambie, Goedgebeur and Jooken, The maximum number of connected sets in regular graphs, Electron. J. Combin. 32(1) (2025) #P1.20, §6, p. 17"
+      url: "https://doi.org/10.37236/12625"
+    catalog: Q4146
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719972"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Equal belief-propagation images without universal fields"
+    repo: convex-bp-no-universal-fields
+    category: "Probability & Stochastic Processes"
+    type: "Counterexample"
+    status: solved
+    result: "Equality of the full and product belief-propagation images does not imply universal fields, shown for proper colorings with q = d + 1 and for the strictly positive three-state antiferromagnetic Potts model at degree 2."
+    source:
+      cite: "Liu, Mani and Pernice, Counterexamples to a Weitz-style reduction for multispin systems, arXiv:2411.06541v2 (2025), §4, Question 3, p. 12"
+      url: "https://arxiv.org/abs/2411.06541"
+    catalog: Q4812
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722110"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A counterexample to uniqueness of the double regular simplex"
+    repo: double-simplex-counterexample
+    category: "Geometry & Topology"
+    type: "Counterexample"
+    status: solved
+    result: "There are 32 unit vectors in R^15 in which every triple contains a pair with inner product −1/15; the set has maximum size and cannot be partitioned into two regular 15-simplices."
+    source:
+      cite: "Bachoc, Bekker, Moustrou and de Oliveira Filho, Obtuse almost-equiangular sets, arXiv:2504.11086 (2025), question after Theorem 1.3, §1.3, p. 4"
+      url: "https://arxiv.org/abs/2504.11086"
+    catalog: Q4636
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722052"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Exact counting of labeled graphs of bounded vertex cover"
+    repo: exact-vertex-cover-graph-count
+    category: "Theory of Computation"
+    type: "Algorithm"
+    status: partial
+    result: "Labeled graphs on n vertices with vertex cover number at most k can be counted exactly by a deterministic algorithm in 2^{O(k²)}·n^{O(1)} bit time; the source's companion 2^{o(n²)}-time question remains open."
+    source:
+      cite: "Hébert-Johnson, PhD dissertation (UC Santa Barbara, 2025), §5.3, first question, printed p. 222"
+      url: "https://escholarship.org/uc/item/9646w20k"
+    catalog: Q4002
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722042"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The Wasserstein derivative of an expanding map"
+    repo: expanding-map-infinite-fixed-space
+    category: "Dynamical Systems & Ergodic Theory"
+    type: "Proof"
+    status: partial
+    result: "For a C² expanding map of a closed positive-dimensional Riemannian manifold preserving a probability measure with positive C¹ density, the fixed space of the Wasserstein derivative is infinite-dimensional; the two-commuting-maps part of the question remains open."
+    source:
+      cite: "Finamore, Gomes and Rodrigues, Pushforward dynamics on Wasserstein spaces and measure rigidity, arXiv:2609.00451v1 (2026), Question 5.1 (first part), p. 52"
+      url: "https://arxiv.org/abs/2609.00451"
+    catalog: Q4113
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24720046"
+    released: 2026-12-01
+    verification: {audits: true, computation: false, lean: partial}
+
+  - title: "Uniform new spectral gaps for genus-two double covers"
+    repo: genus-two-uniform-new-gap
+    category: "Geometry & Topology"
+    type: "Proof"
+    status: solved
+    result: "Every closed orientable genus-two hyperbolic surface has four distinct connected double covers whose new spectral bottoms exceed one absolute positive constant, so the analogue of Hatcher–Petri Theorem 1.1 fails in genus two."
+    source:
+      cite: "Hatcher and Petri, Spectral gaps of double covers of hyperbolic surfaces, arXiv:2610.07193v1 (2026), Question 1.5(c), p. 3"
+      url: "https://arxiv.org/abs/2610.07193"
+    catalog: Q4184
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24720063"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The coefficientwise idealizer of Hurwitz-stable polynomials"
+    repo: hurwitz-idealizer
+    category: "Real & Complex Analysis"
+    type: "Proof"
+    status: solved
+    result: "For every n, a positive coefficient vector preserves strict Hurwitz stability for all input degrees at most n exactly when it passes Kudra's shifted quasi-stability tests, proving Conjecture 1 (X_n = Y_n)."
+    source:
+      cite: "Kudra, The idealizer of the semigroup of stable polynomials, arXiv:2605.07628v2 (2026), Conjecture 1, p. 2"
+      url: "https://arxiv.org/abs/2605.07628"
+    catalog: Q4566
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722048"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Exact generating functions for Mahonian superdiagonals"
+    repo: mahonian-superdiagonals
+    category: "Combinatorics & Graph Theory"
+    type: "Proof"
+    status: solved
+    result: "For every i ≥ 1 the i-th Mahonian superdiagonal series S_{−i} satisfies x^i S_{−i}(x) − S_0(x)C(x)^{−i} = P_i(x)/(1−x)^i, with P_i an integer polynomial of exact degree 3i−2 and C the Catalan series."
+    source:
+      cite: "Claesson, Franklín and Steingrímsson, Permutations with few inversions, Electron. J. Combin. 30(4) (2023) #P4.7, §5, Conjecture 15, p. 17"
+      url: "https://doi.org/10.37236/12075"
+    catalog: Q4430
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24721904"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A subtree bijection for two mixed binary tree patterns"
+    repo: mixed-binary-tree-subtree-swap
+    category: "Combinatorics & Graph Theory"
+    type: "Construction"
+    status: solved
+    result: "The avoidance classes of the two mixed patterns with preorder permutation 31245 are equinumerous, via an explicit subtree-swapping bijection that preserves tree size and the number of right edges."
+    source:
+      cite: "Gregor, Mütze and Namrata, Combinatorial generation via permutation languages. VI. Binary trees, Eur. J. Combin. 122 (2024) 104020, §8.3, printed pp. 36–37 (author copy)"
+      url: "https://doi.org/10.1016/j.ejc.2024.104020"
+    catalog: Q4758
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719327"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Cutoff for the power-biased colored one-sided transposition shuffle"
+    repo: power-biased-colored-cutoff
+    category: "Probability & Stochastic Processes"
+    type: "Asymptotics"
+    status: partial
+    result: "For every fixed real bias exponent and fixed cyclic color modulus, the power-biased colored one-sided transposition shuffle has total-variation cutoff at the time of its permutation projection; separation-distance cutoff remains open."
+    source:
+      cite: "Matheau-Raven, PhD thesis (University of York, 2020), Conjecture 4.5.8, printed p. 138 (restated as Conjecture 1.5 in Deng and Tan, arXiv:2211.10462v2)"
+      url: "https://etheses.whiterose.ac.uk/id/eprint/28076/"
+    catalog: Q4953
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722138"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Quantified unions of at most three affine systems"
+    repo: quantified-unions-of-affine-systems
+    category: "Theory of Computation"
+    type: "Algorithm"
+    status: partial
+    result: "Quantified Boolean formulas with an arbitrary quantifier prefix whose matrix is a union of at most three affine systems over F_2 can be evaluated in polynomial time; the 2-CNF branch of the question remains open."
+    source:
+      cite: "Eriksson, Lagerkvist, Ordyniak, Osipov, Panolan and Rychlicki, Backdoors for Quantified Boolean Formulas, arXiv:2604.15927v1 (2026), §8, printed p. 58"
+      url: "https://arxiv.org/abs/2604.15927"
+    catalog: Q4751
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719299"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A residually finite free-product obstruction to the L2-Hall property"
+    repo: residually-finite-hall-counterexample
+    category: "Algebra & Algebraic Geometry"
+    type: "Counterexample"
+    status: solved
+    result: "The free product BS(1,2) * Z of two finitely generated residually finite L²-Hall groups is not L²-Hall, and the same example disproves Fisher–Morales Conjecture 4.11."
+    source:
+      cite: "Morales, DPhil thesis (University of Oxford, 2025), Question 3.4.3, printed p. 65; also Fisher and Morales, Compos. Math. 161 (2025), p. 1592"
+      url: "https://doi.org/10.1112/S0010437X25007444"
+    catalog: Q4882
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722136"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "The weak limit of the size of a root-doubling recursive tree"
+    repo: root-doubling-weak-limit
+    category: "Probability & Stochastic Processes"
+    type: "Asymptotics"
+    status: solved
+    result: "In the model that doubles the tree only when the root is selected, B_n/n converges in distribution to 1/V, where V is an exponentially weighted occupation integral of a stationary alternating renewal process with Exp(1) on-times and log 2 off-times."
+    source:
+      cite: "Björnberg and Mailler, A random recursive tree model with doubling events, Stochastic Process. Appl. 192 (2026) 104790 (arXiv:2501.18466v3), Remark 1.2, p. 2"
+      url: "https://arxiv.org/abs/2501.18466"
+    catalog: Q4490
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24721924"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Uniform decay of the diagonal-subsemigroup coefficient"
+    repo: semilattice-dsc-decay
+    category: "Algebra & Algebraic Geometry"
+    type: "Asymptotics"
+    status: solved
+    result: "For finite meet semilattices S of size n, the ratio χ(S) of congruences to reflexive compatible relations is O(log n/√n) uniformly, so it tends to zero as n grows."
+    source:
+      cite: "Barber and Ruškuc, Comparing numbers of diagonal subsemigroups and congruences for semigroups, arXiv:2602.17286v2 (2026), §4, p. 15"
+      url: "https://arxiv.org/abs/2602.17286"
+    catalog: Q4528
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722010"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "A strict magnetic p-Laplacian bound on the plane"
+    repo: strict-magnetic-p-laplacian
+    category: "Real & Complex Analysis"
+    type: "Proof"
+    status: solved
+    result: "For a nonzero constant magnetic field on the plane and p > 2, the magnetic p-Laplacian infimum strictly exceeds the coefficient (2/p)^{p/2}|B|^{p/2}, so that lower bound is not sharp; the sharp value and attainment stay open."
+    source:
+      cite: "Krejčiřík and Sannipoli, Spectral geometry of the magnetic p-Laplacian, arXiv:2609.37313v1 (2026), §5(1), p. 25"
+      url: "https://arxiv.org/abs/2609.37313"
+    catalog: Q4284
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719974"
+    released: 2026-12-01
+    verification: {audits: true, computation: false, lean: partial}
+
+  - title: "Computing total restrained coalitions on trees"
+    repo: tree-coalition-polynomial-algorithm
+    category: "Combinatorics & Graph Theory"
+    type: "Algorithm"
+    status: solved
+    result: "The total restrained coalition number of an arbitrary tree can be computed in polynomial time."
+    source:
+      cite: "Chellali, Golmohammadi, Matrokhin, Takhonov and Valenzuela-Tripodoro, Total restrained coalitions in graphs, Comput. Appl. Math. 45 (2026) art. 50, §5 direction 4, p. 13"
+      url: "https://doi.org/10.1007/s40314-025-03439-w"
+    catalog: Q4411
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24721902"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Nonexistence of the forty-vertex type-II association scheme"
+    repo: type-II-order-40-nonexistence
+    category: "Combinatorics & Graph Theory"
+    type: "Proof"
+    status: solved
+    result: "No type-II association scheme with ten teams of four (forty vertices) exists, even in a rational matrix relaxation."
+    source:
+      cite: "Higashitani and Kurihara, Imprimitive association schemes and elimination theory, arXiv:2603.20989v2 (2026), Problem 8.3, p. 43"
+      url: "https://arxiv.org/abs/2603.20989"
+    catalog: Q4363
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24719984"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
+
+  - title: "Uniform right-angled Coxeter orbit embeddings"
+    repo: uniform-coxeter-orbit-embeddings
+    category: "Geometry & Topology"
+    type: "Proof"
+    status: solved
+    result: "For every d > 1, the orbit map of the uniform Tits–Vinberg representation of a right-angled Coxeter group into the symmetric space of GL(V) is a quasi-isometric embedding."
+    source:
+      cite: "Douba, Unipotents and Graph Manifold Groups, PhD thesis (McGill University, 2022), Question 4.0.2, p. 62"
+      url: "https://mcgill.scholaris.ca/handle/20.500.14905/127013"
+    catalog: Q4841
+    pdf: "paper/main.pdf"
+    doi: "10.5281/zenodo.24722116"
+    released: 2026-12-01
+    verification: {audits: true, computation: true, lean: partial}
