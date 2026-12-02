@@ -12,7 +12,7 @@ CATEGORIES = [  # display order
     "Combinatorics & Graph Theory", "Number Theory", "Algebra & Algebraic Geometry",
     "Geometry & Topology", "Real & Complex Analysis", "Functional Analysis & Operator Theory",
     "Dynamical Systems & Ergodic Theory", "Probability & Stochastic Processes", "Statistics",
-    "Logic & Foundations", "Theory of Computation", "Game Theory & Social Choice",
+    "Logic & Foundations", "Quantum Foundations", "Theory of Computation", "Game Theory & Social Choice",
     "AI, Decision & Causal Reasoning",
 ]
 STATUS = {"solved": "Solved", "corollary": "Corollary", "independent-proof": "Independent proof",

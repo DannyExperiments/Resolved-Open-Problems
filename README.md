@@ -4,11 +4,11 @@
 
 | Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | Full Lean check | Partial Lean check | With DOIs |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **141** | 5 | 4 | 13 | 3 | **166** | 3 | 153 | 166 |
+| **142** | 5 | 4 | 13 | 3 | **167** | 3 | 154 | 167 |
 
 ## Browse by field
 
-[Combinatorics & Graph Theory](#combinatorics--graph-theory) (19) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (10) · [Geometry & Topology](#geometry--topology) (11) · [Real & Complex Analysis](#real--complex-analysis) (11) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (13) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (4) · [Probability & Stochastic Processes](#probability--stochastic-processes) (17) · [Statistics](#statistics) (9) · [Logic & Foundations](#logic--foundations) (4) · [Theory of Computation](#theory-of-computation) (22) · [Game Theory & Social Choice](#game-theory--social-choice) (10) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
+[Combinatorics & Graph Theory](#combinatorics--graph-theory) (19) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (10) · [Geometry & Topology](#geometry--topology) (11) · [Real & Complex Analysis](#real--complex-analysis) (11) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (13) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (4) · [Probability & Stochastic Processes](#probability--stochastic-processes) (17) · [Statistics](#statistics) (9) · [Logic & Foundations](#logic--foundations) (4) · [Quantum Foundations](#quantum-foundations) (1) · [Theory of Computation](#theory-of-computation) (22) · [Game Theory & Social Choice](#game-theory--social-choice) (10) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
 
 Also listed, not counted in the headline: [Corollaries of known work](#corollaries-of-known-work) (5) · [Independent proofs of previously solved problems](#independent-proofs-of-previously-solved-problems) (4) · [Partial results](#partial-results) (13) · [Computations and enumerations](#computations-and-enumerations) (3)
 
@@ -156,6 +156,12 @@ Symbols: ✅ AI-run mathematical and literature audits · 🔢 reproducible comp
 | **[Compact models for semialgebraic modal logic](https://github.com/DannyExperiments/compact-models-semialgebraic-modal-logic)**<br>Every closed semialgebraic set has the modal logic of a compact polyhedron, and every sufficiently large radial truncation is a strong deformation retract with the same logic. | [Kreuzer, Modal Logics of Tame Topologies, MSc thesis (University of Amsterdam, 2026), question after Corollary 5.65, p. 81](https://scripties.uba.uva.nl/search?id=record_57368) | Proof | ✅🔢◐ | [repo](https://github.com/DannyExperiments/compact-models-semialgebraic-modal-logic) · [PDF](https://github.com/DannyExperiments/compact-models-semialgebraic-modal-logic/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24666115) |
 | **[Nonhyperfinite conjugacy of finitely generated discrete subgroups](https://github.com/DannyExperiments/nonhyperfinite-conjugacy)**<br>In a connected six-dimensional Lie group, conjugacy on discrete subgroups isomorphic to Z^3 is not essentially hyperfinite: the SL2(Z) action on the two-torus reduces continuously to it. | [Bergfalk and Smythe, arXiv:2512.24996v1 (2025), §9, Question 17](https://arxiv.org/abs/2512.24996) | Construction | ✅🔢◐ | [repo](https://github.com/DannyExperiments/nonhyperfinite-conjugacy) · [PDF](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24624846) |
 | **[Two infinitary axiomatization questions in Abelian logic](https://github.com/DannyExperiments/archimedean-rules-abelian-logic)**<br>The plain Archimedean rule alone axiomatizes infinitary real Abelian logic, while integer consequence strictly exceeds Abelian logic with the disjunctive Archimedean and (IDC) rules, refuting Conjecture 3.8. | [Cintula, Jankovec and Noguera, Superabelian logics, Rev. Symb. Log. (2026), §3: question after Theorem 3.4 (printed p. 229) and Conjecture 3.8 (printed p. 231)](https://doi.org/10.1017/S1755020326101129) | Proof | ✅🔢◐ | [repo](https://github.com/DannyExperiments/archimedean-rules-abelian-logic) · [PDF](https://github.com/DannyExperiments/archimedean-rules-abelian-logic/blob/main/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.24722099) |
+
+## Quantum Foundations
+
+| Result | Original source | Type | Checks | Links |
+|---|---|---|:-:|---|
+| **[Never-ψ-ontic models for single-system quantum measurements](https://github.com/DannyExperiments/never-psi-ontic-models)**<br>For every d ≥ 3, a never-ψ-ontic model reproduces all pure-state and projective-measurement statistics of a single system, with each ontic state shared by two distinct rays. | [Leifer, Is the Quantum State Real?, Quanta 3 (2014), §14.2, question 4 (PC-000309)](https://doi.org/10.12743/quanta.v3i1.22) | Construction | ✅🔢◐ | [repo](https://github.com/DannyExperiments/never-psi-ontic-models) · [PDF](https://github.com/DannyExperiments/never-psi-ontic-models/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24760440) |
 
 ## Theory of Computation
 
