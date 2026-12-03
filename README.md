@@ -4,11 +4,11 @@
 
 | Solved (apparently new) | Corollaries | Independent proofs | Partial results | Computations | **Total entries** | Full Lean check | Partial Lean check | With DOIs |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **142** | 5 | 4 | 13 | 3 | **167** | 3 | 154 | 167 |
+| **143** | 5 | 4 | 13 | 3 | **168** | 3 | 155 | 168 |
 
 ## Browse by field
 
-[Combinatorics & Graph Theory](#combinatorics--graph-theory) (19) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (10) · [Geometry & Topology](#geometry--topology) (11) · [Real & Complex Analysis](#real--complex-analysis) (11) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (13) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (4) · [Probability & Stochastic Processes](#probability--stochastic-processes) (17) · [Statistics](#statistics) (9) · [Logic & Foundations](#logic--foundations) (4) · [Quantum Foundations](#quantum-foundations) (1) · [Theory of Computation](#theory-of-computation) (22) · [Game Theory & Social Choice](#game-theory--social-choice) (10) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
+[Combinatorics & Graph Theory](#combinatorics--graph-theory) (19) · [Algebra & Algebraic Geometry](#algebra--algebraic-geometry) (10) · [Geometry & Topology](#geometry--topology) (11) · [Real & Complex Analysis](#real--complex-analysis) (11) · [Functional Analysis & Operator Theory](#functional-analysis--operator-theory) (13) · [Dynamical Systems & Ergodic Theory](#dynamical-systems--ergodic-theory) (4) · [Probability & Stochastic Processes](#probability--stochastic-processes) (17) · [Statistics](#statistics) (9) · [Logic & Foundations](#logic--foundations) (4) · [Quantum Foundations](#quantum-foundations) (2) · [Theory of Computation](#theory-of-computation) (22) · [Game Theory & Social Choice](#game-theory--social-choice) (10) · [AI, Decision & Causal Reasoning](#ai-decision--causal-reasoning) (11)
 
 Also listed, not counted in the headline: [Corollaries of known work](#corollaries-of-known-work) (5) · [Independent proofs of previously solved problems](#independent-proofs-of-previously-solved-problems) (4) · [Partial results](#partial-results) (13) · [Computations and enumerations](#computations-and-enumerations) (3)
 
@@ -161,6 +161,7 @@ Symbols: ✅ AI-run mathematical and literature audits · 🔢 reproducible comp
 
 | Result | Original source | Type | Checks | Links |
 |---|---|---|:-:|---|
+| **[A seven-party holographic entropy facet](https://github.com/DannyExperiments/seven-party-holographic-entropy-facet)**<br>Hippeläinen’s inequality V₇′ defines a facet of the seven-party holographic entropy cone in the weighted graph model. | [Hippeläinen, Holographic entropy inequalities without unscaled contraction proofs, Hexagon Math 2611.00252v1 (2026), Remark 5.8, p. 17](https://hexagonmath.org/pdf/2611.00252v1#page=17) | Proof | ✅🔢◐ | [repo](https://github.com/DannyExperiments/seven-party-holographic-entropy-facet) · [PDF](https://github.com/DannyExperiments/seven-party-holographic-entropy-facet/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24765863) |
 | **[Never-ψ-ontic models for single-system quantum measurements](https://github.com/DannyExperiments/never-psi-ontic-models)**<br>For every d ≥ 3, a never-ψ-ontic model reproduces all pure-state and projective-measurement statistics of a single system, with each ontic state shared by two distinct rays. | [Leifer, Is the Quantum State Real?, Quanta 3 (2014), §14.2, question 4 (PC-000309)](https://doi.org/10.12743/quanta.v3i1.22) | Construction | ✅🔢◐ | [repo](https://github.com/DannyExperiments/never-psi-ontic-models) · [PDF](https://github.com/DannyExperiments/never-psi-ontic-models/blob/main/paper/manuscript.pdf) · [DOI](https://doi.org/10.5281/zenodo.24760440) |
 
 ## Theory of Computation
