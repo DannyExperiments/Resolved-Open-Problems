@@ -2506,3 +2506,18 @@ entries:
     doi: "10.5281/zenodo.24760440"
     released: "2026-12-03"
     verification: {audits: true, computation: true, lean: "partial"}
+
+  - title: "A seven-party holographic entropy facet"
+    repo: "seven-party-holographic-entropy-facet"
+    category: "Quantum Foundations"
+    type: "Proof"
+    status: "solved"
+    result: "Hippeläinen’s inequality V₇′ defines a facet of the seven-party holographic entropy cone in the weighted graph model."
+    source:
+      cite: "Hippeläinen, Holographic entropy inequalities without unscaled contraction proofs, Hexagon Math 2611.00252v1 (2026), Remark 5.8, p. 17"
+      url: "https://hexagonmath.org/pdf/2611.00252v1#page=17"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24765863"
+    released: "2026-12-03"
+    verification: {audits: true, computation: true, lean: "partial"}
