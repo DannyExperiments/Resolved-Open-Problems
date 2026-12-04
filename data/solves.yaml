@@ -2521,3 +2521,18 @@ entries:
     doi: "10.5281/zenodo.24765863"
     released: "2026-12-03"
     verification: {audits: true, computation: true, lean: "partial"}
+
+  - title: "Three pieces are necessary in Dudeney's Joiner's Problem"
+    repo: "dudeney-joiners-problem"
+    category: "Geometry & Topology"
+    type: "Exact value"
+    status: "solved"
+    result: "Dudeney's 1913 house requires exactly three pieces to form a square, with reflections and disconnected Lebesgue-measurable pieces allowed and both partitions taken up to null sets."
+    source:
+      cite: "Dudeney, The Joiner's Problem, The Strand Magazine 46 (1913), No. 163, pp. 472 (question) and 600 (construction)"
+      url: "https://upload.wikimedia.org/wikisource/en/thumb/1/1c/The_Strand_Magazine_%28Volume_46%29.djvu/page490-1280px-The_Strand_Magazine_%28Volume_46%29.djvu.jpg"
+    catalog: null
+    pdf: "paper/manuscript.pdf"
+    doi: "10.5281/zenodo.24831125"
+    released: "2026-12-04"
+    verification: {audits: true, computation: true, lean: "partial"}
